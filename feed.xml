@@ -5,8 +5,17 @@
     <link>https://fpaldia.es/radar/</link>
     <description>Señales de Formación Profesional en toda España: convocatorias, normativa, FP Dual y empleo.</description>
     <language>es-ES</language>
-    <lastBuildDate>Fri, 27 Nov 2026 08:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 08:00:00 +0000</lastBuildDate>
     <atom:link href="https://fpaldia.es/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>La ley de FP busca una formación conectada al mundo laboral</title>
+      <link>https://www.latribunadeciudadreal.es/noticia/zdf83bea3-0976-4b76-98f05c00c1952a23/202611/la-ley-de-fp-busca-una-formacion-conectada-al-mundo-laboral</link>
+      <guid>https://www.latribunadeciudadreal.es/noticia/zdf83bea3-0976-4b76-98f05c00c1952a23/202611/la-ley-de-fp-busca-una-formacion-conectada-al-mundo-laboral</guid>
+      <description>&lt;p&gt;Castilla-La Mancha · La Tribuna de Ciudad Real.&lt;/p&gt;&lt;p&gt;&lt;a href="https://fpaldia.es/radar/"&gt;Ver más señales en FP Radar&lt;/a&gt; · &lt;a href="https://fpaldia.es/newsletter/"&gt;Recibir FP al día&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Castilla-La Mancha</category>
+      <category>Normativa</category>
+      <pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Real Decreto 1047/2026: Regulación Centros de FP. Excelencia, Integrados, Privados</title>
       <link>https://anpecastillalamancha.es/notices/207232/Real-Decreto-10472026-Regulaci%C3%B3n-Centros-de-FP.-Excelencia,-Integrados,-Privados</link>
@@ -60,15 +69,6 @@
       <category>Andalucía</category>
       <category>Empresa y Dual</category>
       <pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CORVE simplifica la incorporación de alumnos de FP dual a sus empresas asociadas</title>
-      <link>https://www.posventa.com/texto-diario/mostrar/6097565/corve-simplifica-incorporacion-alumnos-fp-dual-empresas-asociadas</link>
-      <guid>https://www.posventa.com/texto-diario/mostrar/6097565/corve-simplifica-incorporacion-alumnos-fp-dual-empresas-asociadas</guid>
-      <description>&lt;p&gt;Relación entre centros y empresas: FP Dual y prácticas.&lt;/p&gt;&lt;p&gt;Cataluña · Posventa.com de Automoción.&lt;/p&gt;&lt;p&gt;&lt;a href="https://fpaldia.es/radar/"&gt;Ver más señales en FP Radar&lt;/a&gt; · &lt;a href="https://fpaldia.es/newsletter/"&gt;Recibir FP al día&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Cataluña</category>
-      <category>Empresa y Dual</category>
-      <pubDate>Fri, 20 Nov 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Una plataforma conectará empresas y centros de FP dual en la región</title>
