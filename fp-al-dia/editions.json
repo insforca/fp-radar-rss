@@ -1376,6 +1376,176 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-01",
+   "headline": "La ley de FP busca una formación conectada al mundo laboral",
+   "items": [
+    {
+     "trend": "up",
+     "titular": "La ley de FP busca una formación conectada al mundo laboral",
+     "ambito": "Castilla-La Mancha",
+     "por_que": "",
+     "fuente": "La Tribuna de Ciudad Real · latribunadeciudadreal.es",
+     "url": "https://www.latribunadeciudadreal.es/noticia/zdf83bea3-0976-4b76-98f05c00c1952a23/202611/la-ley-de-fp-busca-una-formacion-conectada-al-mundo-laboral",
+     "tema": "Normativa"
+    },
+    {
+     "trend": "warn",
+     "titular": "Real Decreto 1047/2026: Regulación Centros de FP. Excelencia, Integrados, Privados",
+     "ambito": "Castilla-La Mancha",
+     "por_que": "Cambio normativo: conviene ver cómo afecta a centros, docentes y alumnado.",
+     "fuente": "ANPE Castilla La Mancha · anpecastillalamancha.es",
+     "url": "https://anpecastillalamancha.es/notices/207232/Real-Decreto-10472026-Regulaci%C3%B3n-Centros-de-FP.-Excelencia,-Integrados,-Privados",
+     "tema": "Normativa"
+    },
+    {
+     "trend": "eq",
+     "titular": "El Gobierno aprueba la reducción de las ratios en Educación Infantil,",
+     "ambito": "España",
+     "por_que": "",
+     "fuente": "Bachillerato y FP · elconfidencial.com",
+     "url": "https://www.elconfidencial.com/espana/2026-11-24/educacion-asturiano-aragones-ratios-1tps_4471606/",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "Enseñanza privada y concertada avisan de que los nuevos requisitos de Infantil y FP",
+     "ambito": "Madrid",
+     "por_que": "",
+     "fuente": "Europa Press · europapress.es",
+     "url": "https://www.europapress.es/sociedad/educacion-00468/noticia-ensenanza-privada-concertada-avisan-nuevos-requisitos-infantil-fp-ponen-riesgo-cientos-centros-20261124140816.html",
+     "tema": "Erasmus+"
+    },
+    {
+     "trend": "eq",
+     "titular": "Nuevas calificaciones de Centros de Referencia Nacional de FP",
+     "ambito": "España",
+     "por_que": "",
+     "fuente": "Andalucía · anpeandalucia.es",
+     "url": "https://anpeandalucia.es/notices/205727/Nuevas-calificaciones-de-Centros-de-Referencia-Nacional-de-FP",
+     "tema": "Centros"
+    },
+    {
+     "trend": "eq",
+     "titular": "La nueva FP gallega que abre las puertas a un título universitario",
+     "ambito": "Galicia",
+     "por_que": "",
+     "fuente": "británico con solo un año ... · larazon.es",
+     "url": "https://www.larazon.es/galicia/nueva-gallega-que-abre-puertas-titulo-universitario-britanico-solo-ano-mas-estudios_202611256b0702d6f6da642efefaefea.html",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "A Coruña estrena la primera doble titulación internacional de FP en España con 117 solicitudes",
+     "ambito": "Galicia",
+     "por_que": "",
+     "fuente": "El Español · elespanol.com",
+     "url": "https://www.elespanol.com/quincemil/cultura/educacion/20261125/coruna-estrena-primera-doble-titulacion-internacional-fp-espana-solicitudes/1003744471541_0.html",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "Madrid concede becas de FP a más de 12.500 alumnos con ayudas de hasta 3.500 euros",
+     "ambito": "Madrid",
+     "por_que": "",
+     "fuente": "Telemadrid · telemadrid.es",
+     "url": "https://www.telemadrid.es/noticias/sociedad/madrid-concede-becas-fp-12_1_2848247.amp.html",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "La Cámara de Comercio celebrará el 2 de diciembre su Feria de Formación Profesional Dual",
+     "ambito": "Ceuta y Melilla",
+     "por_que": "Conecta centros y empresas: pista para quien busca alumnado en formación.",
+     "fuente": "La Verdad de Ceuta · laverdaddeceuta.com",
+     "url": "https://www.laverdaddeceuta.com/sociedad/noticias/sociedad/empleo/la-camara-de-comercio-celebrara-el-2-de-diciembre-su-feria-de-formacion-profesional-dual",
+     "tema": "FP Dual"
+    },
+    {
+     "trend": "eq",
+     "titular": "Un futuro que se solda en Carballo: a FP do IES Monte Neme presume de pleno emprego",
+     "ambito": "Galicia",
+     "por_que": "",
+     "fuente": "El Correo Gallego · elcorreogallego.es",
+     "url": "https://www.elcorreogallego.es/concellos/2026/11/28/futuro-solda-carballo-fp-do-136918354.html",
+     "tema": "Centros"
+    }
+   ],
+   "boletines": {
+    "canarias": [
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publica el Convenio con el Gobierno de Canarias, para el desarrollo de la formación en…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25074",
+      "fecha": "2026-11-28"
+     }
+    ],
+    "espana": [
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publica el Convenio con el Instituto Santa María de los Apóstoles, para la realización…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25172",
+      "fecha": "2026-11-30"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publica el Convenio con la Comunidad Foral de Navarra, para el funcionamiento, como…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25067",
+      "fecha": "2026-11-28"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Real Decreto 1047/2026: regulan los centros asociados, los centros de segunda oportunidad en el…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24916",
+      "fecha": "2026-11-27"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Real Decreto 1048/2026: califica como Centro de Referencia Nacional de Industrias Extractivas de…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24917",
+      "fecha": "2026-11-27"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Real Decreto 1049/2026: califica como Centro de Referencia Nacional de Confección en Textil y Piel…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24918",
+      "fecha": "2026-11-27"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Real Decreto 1052/2026: modifican el Real Decreto 132/2010, de 12 de febrero, por el que se…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24921",
+      "fecha": "2026-11-27"
+     }
+    ],
+    "oposiciones": [
+     {
+      "fuente": "BOE",
+      "titulo": "Proceso selectivo de profesorado · Castilla y León",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25246",
+      "fecha": "2026-12-01"
+     }
+    ],
+    "abiertas": [
+     {
+      "fuente": "BOC",
+      "titulo": "Resolución (Dirección General de Personal y Formación del Profesorado): convoca concurso general de…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/220/3778.html",
+      "fecha": "2026-11-04",
+      "hasta": "31/12",
+      "tramite": null
+     },
+     {
+      "fuente": "BOC",
+      "titulo": "Resolución (Servicio Canario de Empleo): aprueban las bases específicas y se convoca procedimiento…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/208/3589.html",
+      "fecha": "2026-10-19",
+      "hasta": "31/12",
+      "tramite": null
+     }
+    ]
+   }
   }
  ]
 }
