@@ -1546,6 +1546,142 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-04",
+   "headline": "BORM: Convenio colaboración CARM y Ministerio Defensa enseñanzas de FP en centros",
+   "items": [
+    {
+     "trend": "eq",
+     "titular": "BORM: Convenio colaboración CARM y Ministerio Defensa enseñanzas de FP en centros",
+     "ambito": "Murcia",
+     "por_que": "",
+     "fuente": "SIDI · sidimurcia.org",
+     "url": "https://sidimurcia.org/index.php/2026/12/01/borm-convenio-colaboracion-carm-y-ministerio-defensa-ensenanzas-de-fp-en-centros-docentes-militares-7/",
+     "tema": "Centros"
+    },
+    {
+     "trend": "warn",
+     "titular": "Se abre en enero el plazo de inscripción en las pruebas para acceder a una FP media o superior",
+     "ambito": "Andalucía",
+     "por_que": "Hay plazo abierto: revisa requisitos y fechas antes de que cierre.",
+     "fuente": "Diario de Sevilla · diariodesevilla.es",
+     "url": "https://www.diariodesevilla.es/andalucia/abre-enero-plazo-inscripcion-pruebas_0_2008628502.html",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "up",
+     "titular": "La Feria de FP de la Cámara conecta a estudiantes y empresas para impulsar nuevas",
+     "ambito": "España",
+     "por_que": "",
+     "fuente": "ceutatv.com",
+     "url": "https://www.ceutatv.com/ute/feria-fp-camara-conecta-estudiantes-empresas-impulsar-nuevas-oportunidades-empleo/20261202103013262802.html",
+     "tema": "FP Dual"
+    },
+    {
+     "trend": "up",
+     "titular": "Confebask pone en valor la FP Dual Intensiva",
+     "ambito": "España",
+     "por_que": "Conecta centros y empresas: pista para quien busca alumnado en formación.",
+     "fuente": "Estrategia Empresarial · estrategia.net",
+     "url": "https://estrategia.net/noticias/confebask-pone-en-valor-la-fp-dual-intensiva",
+     "tema": "FP Dual"
+    },
+    {
+     "trend": "eq",
+     "titular": "Educación licitará por 9,6 millones el nuevo edificio de FP en Tudela",
+     "ambito": "Navarra",
+     "por_que": "",
+     "fuente": "Diario de Navarra · diariodenavarra.es",
+     "url": "https://www.diariodenavarra.es/noticias/navarra/tudela-ribera/2026/12/03/educacion-licitara-9-6-millones-nuevo-edificio-fp-tudela-844606-22.html",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "La FP canaria estrecha lazos con China a través del CIFP San Cristóbal con una academia",
+     "ambito": "Canarias",
+     "por_que": "",
+     "fuente": "Canarias7 · canarias7.es",
+     "url": "https://www.canarias7.es/sociedad/educacion/canaria-estrecha-lazos-china-traves-cifp-san-20261130173222-nt_amp.html",
+     "tema": "Centros"
+    },
+    {
+     "trend": "eq",
+     "titular": "Castilla-La Mancha bate su récord de empleo con 836.725 personas afiliadas y es la región",
+     "ambito": "Castilla-La Mancha",
+     "por_que": "",
+     "fuente": "Gobierno de Castilla-La Mancha · castillalamancha.es",
+     "url": "https://www.castillalamancha.es/actualidad/notasdeprensa/castilla-la-mancha-bate-su-record-de-empleo-con-836725-personas-afiliadas-y-es-la-region-que-mas",
+     "tema": "Empleo"
+    },
+    {
+     "trend": "eq",
+     "titular": "Quince participantes de VÍAS Integración Aspe dan el salto hacia el empleo cualificado tras…",
+     "ambito": "España",
+     "por_que": "",
+     "fuente": "Ayuntamiento de Aspe · aspe.es",
+     "url": "https://aspe.es/quince-participantes-de-vias-integracion-aspe-dan-el-salto-hacia-el-empleo-cualificado-tras-completar-un-curso-practico-de-electricidad-con-fempa/",
+     "tema": "Empleo"
+    },
+    {
+     "trend": "eq",
+     "titular": "El Gobierno Vasco presenta el Plan de Formación Profesional Inicial",
+     "ambito": "País Vasco",
+     "por_que": "",
+     "fuente": "2026-2030 ... - Euskadi.eus · euskadi.eus",
+     "url": "https://www.euskadi.eus/gobierno-vasco/-/noticia/2026/el-gobierno-vasco-presenta-plan-formacion-profesional-inicial-2026-2030-reforzar-oportunidades-educativas-del-alumnado-dificultades-promocion-y-necesidades-apoyo-educativo/",
+     "tema": "FP"
+    }
+   ],
+   "boletines": {
+    "canarias": [],
+    "espana": [
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publica el Convenio con la Comunidad Autónoma de Aragón, para el funcionamiento del…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25534",
+      "fecha": "2026-12-04"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publica el Convenio con la Comunidad Autónoma de Castilla-La Mancha, para el…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25342",
+      "fecha": "2026-12-02"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Corrección de errores de la Re: publica el Convenio con la Comunidad de Madrid, para el…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25343",
+      "fecha": "2026-12-02"
+     }
+    ],
+    "oposiciones": [
+     {
+      "fuente": "BOE",
+      "titulo": "Proceso selectivo de profesorado · Castilla y León",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25246",
+      "fecha": "2026-12-01"
+     }
+    ],
+    "abiertas": [
+     {
+      "fuente": "BOC",
+      "titulo": "Resolución (Dirección General de Personal y Formación del Profesorado): convoca concurso general de…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/220/3778.html",
+      "fecha": "2026-11-04",
+      "hasta": "31/12",
+      "tramite": null
+     },
+     {
+      "fuente": "BOC",
+      "titulo": "Resolución (Servicio Canario de Empleo): aprueban las bases específicas y se convoca procedimiento…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/208/3589.html",
+      "fecha": "2026-10-19",
+      "hasta": "31/12",
+      "tramite": null
+     }
+    ]
+   }
   }
  ]
 }
