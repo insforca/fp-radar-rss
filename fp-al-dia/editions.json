@@ -1682,6 +1682,150 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "El nuevo decreto de FP aporta “más flexibilidad, más empresa y más",
+   "items": [
+    {
+     "trend": "warn",
+     "titular": "El nuevo decreto de FP aporta “más flexibilidad, más empresa y más",
+     "ambito": "Cantabria",
+     "por_que": "Cambio normativo: conviene ver cómo afecta a centros, docentes y alumnado.",
+     "fuente": "oportunidades” · eldiariocantabria.publico.es",
+     "url": "https://eldiariocantabria.publico.es/cantabria/educacion/nuevo-decreto-fp-aporta-mas-flexibilidad-mas-empresa-mas-oportunidades/20261204174608202636.html",
+     "tema": "Normativa"
+    },
+    {
+     "trend": "warn",
+     "titular": "Cantabria culmina su proceso de ordenación de la FP con un nuevo decreto elaborado bajo",
+     "ambito": "Cantabria",
+     "por_que": "Cambio normativo: conviene ver cómo afecta a centros, docentes y alumnado.",
+     "fuente": "Cantabria · cantabria.es",
+     "url": "https://www.cantabria.es/web/comunicados/w/cantabria-culmina-su-proceso-de-ordenaci%C3%B3n-de-la-fp-con-un-nuevo-decreto-elaborado-bajo-los-principios-de-seguridad-jur%C3%ADdica-rigor-t%C3%A9cnico-transparencia-y-participaci%C3%B3n",
+     "tema": "Normativa"
+    },
+    {
+     "trend": "eq",
+     "titular": "Convocatoria de proyectos colaborativos de emprendimiento para alumnado de FP",
+     "ambito": "Andalucía",
+     "por_que": "",
+     "fuente": "ANPE Andalucía · anpeandalucia.es",
+     "url": "https://anpeandalucia.es/notices/197450/Convocatoria-de-proyectos-colaborativos-de-emprendimiento-para-alumnado-de-FP-resoluci%C3%B3n-provisional",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "Fundación Caja Navarra destina 43.500 euros a la formación profesional de 30 jóvenes",
+     "ambito": "Navarra",
+     "por_que": "",
+     "fuente": "Diario de Navarra · diariodenavarra.es",
+     "url": "https://www.diariodenavarra.es/noticias/navarra/2026/12/04/fundacion-caja-navarra-destina-43-500-euros-formacion-profesional-30-jovenes-huerfanos-gaza-844732-15.html",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "La Junta destina 688.000 euros a financiar 180 plazas de FP para trabajadores y…",
+     "ambito": "Andalucía",
+     "por_que": "",
+     "fuente": "Europa Press · europapress.es",
+     "url": "https://www.europapress.es/andalucia/educacion-00651/noticia-junta-destina-688000-euros-financiar-180-plazas-fp-trabajadores-desempleados-ocho-centros-almeria-20261206113951.html",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "El Govern impulsa una estrategia de 32 medidas para impulsar la FP dual hasta 2030",
+     "ambito": "Cataluña",
+     "por_que": "Conecta centros y empresas: pista para quien busca alumnado en formación.",
+     "fuente": "El Periódico · elperiodico.com",
+     "url": "https://www.elperiodico.com/es/sociedad/20261204/govern-impulsa-estrategia-32-medidas-impulsar-la-fp-dual-cataluna-137187934",
+     "tema": "FP Dual"
+    },
+    {
+     "trend": "eq",
+     "titular": "El 'boom' de la FP en la Comunitat Valenciana: crece más que la universidad y cuadruplica",
+     "ambito": "Comunitat Valenciana",
+     "por_que": "",
+     "fuente": "Levante-EMV · levante-emv.com",
+     "url": "https://www.levante-emv.com/comunitat-valenciana/2026/12/07/boom-fp-comunitat-valenciana-crece-137245918.html",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "Castilla-La Mancha destina 215.000 euros a estancias formativas para docentes de FP",
+     "ambito": "Castilla-La Mancha",
+     "por_que": "",
+     "fuente": "Albacete abierto · albaceteabierto.es",
+     "url": "https://www.albaceteabierto.es/noticia/80431/castilla-la-mancha/castilla-la-mancha-destina-215.000-euros-a-estancias-formativas-para-docentes-de-fp.html",
+     "tema": "Profesorado"
+    },
+    {
+     "trend": "eq",
+     "titular": "Los matriculados en Formación Profesional crecen un 55% en una década y la…",
+     "ambito": "España",
+     "por_que": "",
+     "fuente": "Merca2.es",
+     "url": "https://www.merca2.es/2026/12/03/formacion-profesional-record-matriculados-2563827/",
+     "tema": "FP Dual"
+    },
+    {
+     "trend": "eq",
+     "titular": "Ermua impulsa dos programas de empleo para 28 personas beneficiarias",
+     "ambito": "País Vasco",
+     "por_que": "",
+     "fuente": "El Correo · elcorreo.com",
+     "url": "https://www.elcorreo.com/gipuzkoa/ermua-impulsa-dos-programas-empleo-personas-beneficiarias-20261204085918-nt.html",
+     "tema": "Empleo"
+    }
+   ],
+   "boletines": {
+    "canarias": [],
+    "espana": [
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publican Convenios para el desarrollo de estancias formativas del alumnado matriculado…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25807",
+      "fecha": "2026-12-08"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publica el Convenio con la Comunidad de Madrid, para la realización de la fase de…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25817",
+      "fecha": "2026-12-08"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publica el plan de estudios de Máster Universitario en Formación del Profesorado de…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25740",
+      "fecha": "2026-12-07"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publica el Convenio con la Comunidad Autónoma de Aragón, para el funcionamiento del…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25534",
+      "fecha": "2026-12-04"
+     }
+    ],
+    "oposiciones": [],
+    "abiertas": [
+     {
+      "fuente": "BOC",
+      "titulo": "Resolución (Dirección General de Personal y Formación del Profesorado): convoca concurso general de…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/220/3778.html",
+      "fecha": "2026-11-04",
+      "hasta": "31/12",
+      "tramite": null
+     },
+     {
+      "fuente": "BOC",
+      "titulo": "Resolución (Servicio Canario de Empleo): aprueban las bases específicas y se convoca procedimiento…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/208/3589.html",
+      "fecha": "2026-10-19",
+      "hasta": "31/12",
+      "tramite": null
+     }
+    ]
+   }
   }
  ]
 }
