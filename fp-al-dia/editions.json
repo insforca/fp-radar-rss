@@ -1826,6 +1826,157 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-11",
+   "headline": "Qué FP tiene más salida laboral: Aragón lidera la afiliación en Grado",
+   "items": [
+    {
+     "trend": "eq",
+     "titular": "Qué FP tiene más salida laboral: Aragón lidera la afiliación en Grado",
+     "ambito": "Aragón",
+     "por_que": "",
+     "fuente": "Superior · aragondigital.es",
+     "url": "https://www.aragondigital.es/articulo/economia/que-fp-tiene-mas-salida-laboral-aragon-lidera-afiliacion-grado-superior/202612091222041027003.html",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "Las plazas de FP aumentan un 50 por ciento en los últimos cuatro años",
+     "ambito": "Murcia",
+     "por_que": "",
+     "fuente": "CARM.es",
+     "url": "https://www.carm.es/web/pagina?IDCONTENIDO=126830&IDTIPO=10&RASTRO=c77$s3$m",
+     "tema": "FP"
+    },
+    {
+     "trend": "warn",
+     "titular": "Abierto el plazo para solicitar las ayudas de estancias formativas del profesorado de FP",
+     "ambito": "Canarias",
+     "por_que": "Hay plazo abierto: revisa requisitos y fechas antes de que cierre.",
+     "fuente": "ANPE Canarias · anpecanarias.es",
+     "url": "https://anpecanarias.es/notices/207627/Abierto-el-plazo-para-solicitar-las-ayudas-de-estancias-formativas-del-profesorado-de-FP",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "Sanidad, servicios sociales e informática, los perfiles de FP que más",
+     "ambito": "Ceuta y Melilla",
+     "por_que": "",
+     "fuente": "contrata Melilla · elfarodemelilla.es",
+     "url": "https://elfarodemelilla.es/sanidad-servicios-sociales-e-informatica-los-perfiles-de-fp-que-mas-contrata-melilla/",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "Castilla y León, a la cabeza en inserción laboral al terminar estudios de FP de Grado Medio",
+     "ambito": "Castilla y León",
+     "por_que": "Señal del mercado laboral: dónde se mueve el empleo ligado a la FP.",
+     "fuente": "El Mirón de Soria · elmirondesoria.es",
+     "url": "https://elmirondesoria.es/cyl/castilla-y-leon/castilla-y-leon-a-la-cabeza-en-insercion-laboral-al-terminar-estudios-de-fp-de-grado-medio",
+     "tema": "Empleo"
+    },
+    {
+     "trend": "eq",
+     "titular": "La FP bate récord histórico: las profesiones con mayor grado de inserción laboral",
+     "ambito": "España",
+     "por_que": "Señal del mercado laboral: dónde se mueve el empleo ligado a la FP.",
+     "fuente": "ABC · abc.es",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/bate-record-historico-profesiones-mayor-grado-insercion-20261210011153-nt.html",
+     "tema": "Empleo"
+    },
+    {
+     "trend": "eq",
+     "titular": "La tutoría compartida, clave para impulsar la FP dual intensiva en pequeñas empresas",
+     "ambito": "Cataluña",
+     "por_que": "Conecta centros y empresas: pista para quien busca alumnado en formación.",
+     "fuente": "CatalunyaPress · catalunyapress.es",
+     "url": "https://www.catalunyapress.es/articulo/sociedad/2026-12-08/6123303-tutoria-compartida-clave-impulsar-fp-dual-intensiva-pequenas-empresas",
+     "tema": "FP Dual"
+    },
+    {
+     "trend": "eq",
+     "titular": "La FP de Murcia supera la media nacional en titulaciones, formación dual y acceso al empleo",
+     "ambito": "Murcia",
+     "por_que": "Conecta centros y empresas: pista para quien busca alumnado en formación.",
+     "fuente": "cartagenadiario.es",
+     "url": "https://cartagenadiario.es/formacion-profesional-murcia-media-nacional-empleo/",
+     "tema": "FP Dual"
+    },
+    {
+     "trend": "eq",
+     "titular": "Yaiza celebra los 100.000 euros para impulsar el futuro CIFP Timanfaya en el sur de Lanzarote",
+     "ambito": "Canarias",
+     "por_que": "",
+     "fuente": "La Voz de Lanzarote · lavozdelanzarote.com",
+     "url": "https://www.lavozdelanzarote.com/actualidad/politica/yaiza-celebra-100000-euros-impulsar-futuro-cifp-timanfaya-en-sur-lanzarote_247912_102.html",
+     "tema": "Centros"
+    },
+    {
+     "trend": "eq",
+     "titular": "Doce centros de FP imparten formación permanente a empleados",
+     "ambito": "La Rioja",
+     "por_que": "",
+     "fuente": "El Día de la Rioja · eldiadelarioja.es",
+     "url": "https://www.eldiadelarioja.es/noticia/z62b6c248-00c0-4de5-a962bbf2f95d8f65/202612/doce-centros-de-fp-imparten-formacion-permanente-a-empleados",
+     "tema": "Centros"
+    }
+   ],
+   "boletines": {
+    "canarias": [
+     {
+      "fuente": "BOC",
+      "titulo": "Resolución (Dirección General de Personal y Formación del Profesorado): convoca el acceso a listas…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/247/4313.html",
+      "fecha": "2026-12-10"
+     }
+    ],
+    "espana": [
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: establecen, en su ámbito de gestión, determinadas medidas en materia de formación…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25973",
+      "fecha": "2026-12-10"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publica el Convenio con la Comunidad de Madrid, para la realización de la fase de…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25922",
+      "fecha": "2026-12-09"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publican Convenios para el desarrollo de estancias formativas del alumnado matriculado…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25807",
+      "fecha": "2026-12-08"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publica el Convenio con la Comunidad de Madrid, para la realización de la fase de…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25817",
+      "fecha": "2026-12-08"
+     }
+    ],
+    "oposiciones": [],
+    "abiertas": [
+     {
+      "fuente": "BOC",
+      "titulo": "Resolución (Dirección General de Personal y Formación del Profesorado): convoca concurso general de…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/220/3778.html",
+      "fecha": "2026-11-04",
+      "hasta": "31/12",
+      "tramite": null
+     },
+     {
+      "fuente": "BOC",
+      "titulo": "Resolución (Servicio Canario de Empleo): aprueban las bases específicas y se convoca procedimiento…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/208/3589.html",
+      "fecha": "2026-10-19",
+      "hasta": "31/12",
+      "tramite": null
+     }
+    ]
+   }
   }
  ]
 }
