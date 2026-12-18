@@ -2116,6 +2116,169 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-18",
+   "headline": "Retorna Talento FP ofrecerá el próximo curso 120 nuevas becas a gallegos de la diáspora",
+   "items": [
+    {
+     "trend": "eq",
+     "titular": "Retorna Talento FP ofrecerá el próximo curso 120 nuevas becas a gallegos de la diáspora",
+     "ambito": "Galicia",
+     "por_que": "",
+     "fuente": "España Exterior · espanaexterior.com",
+     "url": "https://www.espanaexterior.com/retorna-talento-fp-ofrecera-el-proximo-curso-120-nuevas-becas-a-gallegos-de-la-diaspora/",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "La Xunta anuncia para el próximo curso la primera convocatoria para incorporar a la FP",
+     "ambito": "Galicia",
+     "por_que": "",
+     "fuente": "Europa Press · europapress.es",
+     "url": "https://www.europapress.es/galicia/noticia-xunta-anuncia-proximo-curso-primera-convocatoria-incorporar-fp-expertos-tejido-productivo-20261217131428.html",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "Las empresas españolas invierten casi 11.500 euros de media por alumno de FP Dual",
+     "ambito": "España",
+     "por_que": "Conecta centros y empresas: pista para quien busca alumnado en formación.",
+     "fuente": "Forbes España · forbes.es",
+     "url": "https://forbes.es/ultima-hora/1088300/las-empresas-espanolas-invierten-casi-11-500-euros-de-media-por-alumno-de-fp-dual-intensiva-segun-ceoe/",
+     "tema": "FP Dual"
+    },
+    {
+     "trend": "eq",
+     "titular": "La Generalitat aprueba la estrategia para impulsar la FP dual en Catalunya hasta 2030",
+     "ambito": "Cataluña",
+     "por_que": "Conecta centros y empresas: pista para quien busca alumnado en formación.",
+     "fuente": "El Periódico · elperiodico.com",
+     "url": "https://www.elperiodico.com/es/educacion/20261215/generalitat-aprueba-estrategia-impulsar-fp-dual-137514594",
+     "tema": "FP Dual"
+    },
+    {
+     "trend": "eq",
+     "titular": "Baleares es la comunidad con mayor inserción laboral temprana en FP",
+     "ambito": "Baleares",
+     "por_que": "Señal del mercado laboral: dónde se mueve el empleo ligado a la FP.",
+     "fuente": "Ultima Hora · ultimahora.es",
+     "url": "https://www.ultimahora.es/noticias/local/2026/12/15/2769909/baleares-comunidad-mayor-insercion-laboral-temprana-fp.html",
+     "tema": "Empleo"
+    },
+    {
+     "trend": "eq",
+     "titular": "La FP como forma de captar talento en España y recuperar la inversión",
+     "ambito": "España",
+     "por_que": "",
+     "fuente": "realizada · todotransporte.com",
+     "url": "https://www.todotransporte.com/texto-diario/mostrar/6133371/fp-como-forma-captar-talento-espana-recuperar-inversion-realizada",
+     "tema": "Empleo"
+    },
+    {
+     "trend": "eq",
+     "titular": "Formación CIP imparte seis ciclos oficiales de FP de Grado Superior a distancia para toda…",
+     "ambito": "España",
+     "por_que": "",
+     "fuente": "Europa Press · europapress.es",
+     "url": "https://www.europapress.es/comunicados/empresas-00908/noticia-comunicado-formacion-cip-imparte-seis-ciclos-oficiales-fp-grado-superior-distancia-toda-espana-20261215124937.html",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "LogiRAIL ofrece 30 nuevos puestos de trabajo en su Centro de Competencias Digitales de Linares",
+     "ambito": "Andalucía",
+     "por_que": "",
+     "fuente": "Andalucía Económica · andaluciaeconomica.com",
+     "url": "https://andaluciaeconomica.com/logirail-ofrece-30-nuevos-puestos-de-trabajo-en-su-centro-de-competencias-digitales-de-linares/",
+     "tema": "Digital"
+    },
+    {
+     "trend": "up",
+     "titular": "Turismo pone en marcha la primera FP Adaptada +21 de Canarias en Cocina para jóvenes",
+     "ambito": "Canarias",
+     "por_que": "Toca a la FP de hostelería y turismo, un sector clave para el empleo.",
+     "fuente": "Portal de Noticias del Gobierno de Canarias · gobiernodecanarias.org",
+     "url": "https://www3.gobiernodecanarias.org/noticias/turismo-pone-en-marcha-la-primera-fp-adaptada-21-de-canarias-en-cocina-para-jovenes-con-discapacidad/",
+     "tema": "Hostelería"
+    },
+    {
+     "trend": "eq",
+     "titular": "Guía abre su Centro Ocupacional a la formación práctica de futuros",
+     "ambito": "Canarias",
+     "por_que": "",
+     "fuente": "profesionales en la ... · santamariadeguia.es",
+     "url": "https://santamariadeguia.es/guia-abre-su-centro-ocupacional-a-la-formacion-practica-de-futuros-profesionales-en-la-atencion-a-personas-con-necesidades-educativas-especiales/",
+     "tema": "Centros"
+    }
+   ],
+   "boletines": {
+    "canarias": [
+     {
+      "fuente": "BOC",
+      "titulo": "ORDEN de 1 de diciembre de 202: aprueba, una vez concluido el periodo de prácticas, el expediente…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/250/4375.html",
+      "fecha": "2026-12-15"
+     }
+    ],
+    "espana": [
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publican Convenios para el desarrollo de estancias formativas del Centro Integrado de…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26556",
+      "fecha": "2026-12-18"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publican Convenios para el desarrollo de estancias formativas del alumnado del Centro…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26557",
+      "fecha": "2026-12-18"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publican Convenios para el desarrollo de estancias formativas del alumnado del Centro…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26558",
+      "fecha": "2026-12-18"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publican Convenios para el desarrollo de estancias formativas del alumnado del Centro…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26559",
+      "fecha": "2026-12-18"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Nombramiento de profesorado · Extremadura (Orden EFD/1363/2026)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26380",
+      "fecha": "2026-12-16"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Cambios en nombramientos de profesorado · Región de Murcia (Orden EFD/1359/2026)",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26262",
+      "fecha": "2026-12-15"
+     }
+    ],
+    "oposiciones": [],
+    "abiertas": [
+     {
+      "fuente": "BOC",
+      "titulo": "Resolución (Dirección General de Personal y Formación del Profesorado): convoca concurso general de…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/220/3778.html",
+      "fecha": "2026-11-04",
+      "hasta": "31/12",
+      "tramite": null
+     },
+     {
+      "fuente": "BOC",
+      "titulo": "Resolución (Servicio Canario de Empleo): aprueban las bases específicas y se convoca procedimiento…",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/208/3589.html",
+      "fecha": "2026-10-19",
+      "hasta": "31/12",
+      "tramite": null
+     }
+    ]
+   }
   }
  ]
 }
