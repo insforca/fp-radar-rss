@@ -2439,6 +2439,150 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-25",
+   "headline": "Ocho estudiantes de Granada, entre los mejores expedientes de FP de Andalucía",
+   "items": [
+    {
+     "trend": "eq",
+     "titular": "Ocho estudiantes de Granada, entre los mejores expedientes de FP de Andalucía",
+     "ambito": "Andalucía",
+     "por_que": "",
+     "fuente": "Ahora Granada · ahoragranada.com",
+     "url": "https://www.ahoragranada.com/noticias/ocho-estudiantes-de-granada-entre-los-mejores-expedientes-de-fp-de-andalucia/",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "warn",
+     "titular": "El próximo 12 de enero se abre el plazo para las oposiciones de Secundaria y FP · ORM",
+     "ambito": "Murcia",
+     "por_que": "Hay plazo abierto: revisa requisitos y fechas antes de que cierre.",
+     "fuente": "Onda Regional de Murcia · orm.es",
+     "url": "https://www.orm.es/informativos/el-proximo-12-de-enero-se-abre-el-plazo-para-las-oposiciones-de-secundaria-y-fp/",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "La Junta concede 23 premios extraordinarios de FP de grado superior",
+     "ambito": "Andalucía",
+     "por_que": "",
+     "fuente": "Gente Digital · gentedigital.es",
+     "url": "http://www.gentedigital.es/sevilla/noticia/4404202/la-junta-concede-23-premios-extraordinarios-de-fp-de-grado-superior/",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "FP en Aragón 2027-2028: cómo elegir ciclo, centro y vía de acceso",
+     "ambito": "Aragón",
+     "por_que": "",
+     "fuente": "Go Aragón · goaragon.es",
+     "url": "https://www.goaragon.es/fp-aragon-2027-2028/",
+     "tema": "Centros"
+    },
+    {
+     "trend": "eq",
+     "titular": "FP Dual: Ciudad Real forma a futuros cocineros y camareros",
+     "ambito": "Castilla-La Mancha",
+     "por_que": "Conecta centros y empresas: pista para quien busca alumnado en formación.",
+     "fuente": "Diario de La Mancha · diariodelamancha.com",
+     "url": "https://diariodelamancha.com/ciudad-real-apuesta-por-la-fp-dual-en-hosteleria-con-el-centro-la-fabrica-de-talentos/",
+     "tema": "FP Dual"
+    },
+    {
+     "trend": "eq",
+     "titular": "Siete de cada diez alumnos vascos de FP Superior trabajan tres años después de acabar",
+     "ambito": "España",
+     "por_que": "",
+     "fuente": "El Correo · elcorreo.com",
+     "url": "https://www.elcorreo.com/talento-negocios/siete-diez-alumnos-vascos-superior-trabajan-tres-20261217001344-nt.html",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "FP dual en Aragón: cómo colaborar desde una empresa en 2027",
+     "ambito": "Aragón",
+     "por_que": "Conecta centros y empresas: pista para quien busca alumnado en formación.",
+     "fuente": "Go Aragón · goaragon.es",
+     "url": "https://www.goaragon.es/fp-dual-aragon-empresas-2027/?utm_source=rss&utm_medium=rss&utm_campaign=fp-dual-aragon-empresas-2027",
+     "tema": "FP Dual"
+    },
+    {
+     "trend": "eq",
+     "titular": "El Ayuntamiento movilizará 9 millones para impulsar el empleo, la formación y el emprendimiento",
+     "ambito": "Cantabria",
+     "por_que": "",
+     "fuente": "Ayuntamiento de Santander · santander.es",
+     "url": "https://www.santander.es/contenido/noticia/ayuntamiento-movilizara-9-millones-impulsar-empleo-formacion-emprendimiento",
+     "tema": "Empleo"
+    },
+    {
+     "trend": "eq",
+     "titular": "La Junta destina más de medio millón a 45 proyectos de innovación en FP",
+     "ambito": "Castilla-La Mancha",
+     "por_que": "",
+     "fuente": "CLM24 · clm24.es",
+     "url": "https://www.clm24.es/sociedad/innovacion-fp-junta-destina-mas-500000-euros-45-proyectos/20261221122613487148.html",
+     "tema": "Centros"
+    },
+    {
+     "trend": "eq",
+     "titular": "Actividad de formación para profesorado de FP",
+     "ambito": "Baleares",
+     "por_que": "Afecta directamente a las condiciones del profesorado de FP.",
+     "fuente": "ARTESANALES · caib.es",
+     "url": "https://www.caib.es/webgoib/es/w/activitat-de-formaci%C3%B3-per-a-professorat-d-fp-pizza-i-focaccia-artesanals",
+     "tema": "Profesorado"
+    }
+   ],
+   "boletines": {
+    "canarias": [],
+    "espana": [
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publican Convenios para el desarrollo de estancias formativas del alumnado del Centro…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26893",
+      "fecha": "2026-12-22"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publican Convenios para el desarrollo de estancias formativas del alumnado del Centro…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26894",
+      "fecha": "2026-12-22"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publican Convenios para el desarrollo de estancias formativas del alumnado del Centro…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26895",
+      "fecha": "2026-12-22"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publican Convenios para el desarrollo de estancias formativas del alumnado del Centro…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26896",
+      "fecha": "2026-12-22"
+     },
+     {
+      "fuente": "BOE",
+      "titulo": "Resolución: publican Convenios para el desarrollo de estancias formativas del alumnado del Centro…",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26897",
+      "fecha": "2026-12-22"
+     }
+    ],
+    "oposiciones": [],
+    "abiertas": [
+     {
+      "fuente": "Sede",
+      "titulo": "Ayudas a empresas por la FP Dual 2025-26: subsanación (Anexo III). No es convocatoria nueva · solo para quien ya lo pidió",
+      "url": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/10219",
+      "fecha": "2026-12-20",
+      "hasta": "28/12/2026, 23:59",
+      "cierre": "2026-12-28T23:59",
+      "tramite": null,
+      "canarias": true
+     }
+    ]
+   }
   }
  ]
 }
