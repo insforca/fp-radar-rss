@@ -2583,6 +2583,108 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-29",
+   "headline": "Es oficial: nueva convocatoria de FP con 638 plazas para cursar hasta junio de 2027 con…",
+   "items": [
+    {
+     "trend": "eq",
+     "titular": "Es oficial: nueva convocatoria de FP con 638 plazas para cursar hasta junio de 2027 con…",
+     "ambito": "España",
+     "por_que": "",
+     "fuente": "El Español · elespanol.com",
+     "url": "https://www.elespanol.com/treintayseis/cultura/educacion/20261224/oficial-nueva-convocatoria-fp-plazas-cursar-junio-practicas-empresas-trt/1003744502087_0.html",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "Oposiciones Educación Murcia 2027: ¡1.778 plazas convocadas!",
+     "ambito": "Murcia",
+     "por_que": "",
+     "fuente": "La Región de Murcia ha publicado la convocatoria de 1.778 pl · opositor.com",
+     "url": "https://www.opositor.com/oferta-maestros-y-profesores-murcia/39865",
+     "tema": "Profesorado"
+    },
+    {
+     "trend": "eq",
+     "titular": "Corvera concede 70 becas a estudiantes de Formación Profesional y de la Universidad",
+     "ambito": "Asturias",
+     "por_que": "",
+     "fuente": "El Comercio · elcomercio.es",
+     "url": "https://www.elcomercio.es/asturias/corvera/corvera-concede-becas-estudiantes-formacion-profesional-universidad-20261223191749-nt.html",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "Empleo ofrece 855 plazas gratuitas para formarse en IA, realidad virtual e internet de las…",
+     "ambito": "Andalucía",
+     "por_que": "",
+     "fuente": "Junta de Andalucía · juntadeandalucia.es",
+     "url": "https://www.juntadeandalucia.es/organismos/empleoempresaytrabajoautonomo/servicios/actualidad/noticias/detalle/702994.html",
+     "tema": "Digital"
+    },
+    {
+     "trend": "eq",
+     "titular": "Educación convoca las pruebas para la obtención del graduado en Secundaria dirigidas",
+     "ambito": "Galicia",
+     "por_que": "",
+     "fuente": "Xunta de Galicia · xunta.gal",
+     "url": "https://www.xunta.gal/es/notas-de-prensa/-/nova/031532/educacion-convoca-las-pruebas-para-obtencion-del-graduado-secundaria-dirigidas",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "El Centro de Formación A Aixola cierra 2026 con un balance de más de 3.000",
+     "ambito": "Galicia",
+     "por_que": "",
+     "fuente": "Xunta de Galicia · xunta.gal",
+     "url": "https://www.xunta.gal/es/notas-de-prensa/-/nova/031570/centro-formacion-aixola-cierra-2026-con-balance-mas-3-000-horas-formacion-especializada",
+     "tema": "Centros"
+    },
+    {
+     "trend": "eq",
+     "titular": "Los titulados vascos de FP superior ganan 30.000 euros anuales, 4.500 más que la media española",
+     "ambito": "País Vasco",
+     "por_que": "",
+     "fuente": "El Diario Vasco · diariovasco.com",
+     "url": "https://www.diariovasco.com/economia/trabajo/titulados-vascos-superior-ganan-30000-euros-anuales-20261225080007-nt.html",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "Educación destina 3,4 millones a equipar los ciclos de FP de 174 centros públicos",
+     "ambito": "Comunitat Valenciana",
+     "por_que": "",
+     "fuente": "La Razón · larazon.es",
+     "url": "https://www.larazon.es/comunidad-valenciana/educacion-destina-34-millones-equipar-ciclos-174-centros-publicos_202612276b31024fe379b114e4e5c549.html",
+     "tema": "Centros"
+    },
+    {
+     "trend": "eq",
+     "titular": "España triplica la media de la OCDE en centros educativos sin evaluación del profesorado",
+     "ambito": "España",
+     "por_que": "Afecta directamente a las condiciones del profesorado de FP.",
+     "fuente": "The Objective · theobjective.com",
+     "url": "https://theobjective.com/sociedad/educacion/2026-12-26/espana-triplica-media-ocde-centros-sin-evaluacion-formal-profesorado/",
+     "tema": "Profesorado"
+    },
+    {
+     "trend": "eq",
+     "titular": "Los estudiantes de formación profesional de Baleares podrán hacer sus",
+     "ambito": "Baleares",
+     "por_que": "",
+     "fuente": "prácticas en la ... · europapress.es",
+     "url": "https://www.europapress.es/illes-balears/noticia-estudiantes-formacion-profesional-baleares-podran-hacer-practicas-administracion-autonomica-20261227102200.html",
+     "tema": "Erasmus+"
+    }
+   ],
+   "boletines": {
+    "canarias": [],
+    "espana": [],
+    "oposiciones": [],
+    "abiertas": []
+   }
   }
  ]
 }
