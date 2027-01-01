@@ -7,4 +7,4 @@
 
 - 0.2.1-candidato · 2027-01-01 · corrección de fuente ventana #2 (27/04): Resolución 202/2026, folio 3, «Habilitar el día 27 de abril de 2026 como periodo extraordinario de solicitud de plazas». Horas 00:00–23:59: nota oficial Consejería 23/04/2026 (la resolución no da horas). Sin cambio de fechas. Pendiente: evento en registro.json + revisión/ok Iván antes de publicar.
 
-- Licencia: CC BY 4.0 (decisión Iván 2027-01-01; el registro del vault aún dice CC0 — actualizar evento/versión allí antes de publicar). IDs: se mantienen los del registro (cnr-…#n).
+- Licencia: CC0-1.0, como el registro (decisión Iván 2027-01-01, si los términos Mozilla son compatibles — por confirmar). IDs: se mantienen los del registro (cnr-…#n). Fuente complementaria en revisión nueva, sin reescribir v0.2.
