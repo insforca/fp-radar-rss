@@ -6,3 +6,5 @@
 - v0.2 · evento 4 · alta · `cnr-admision-fp-grado-d:2026-27:solicitud:solicitantes#2`: Día adicional por mantenimiento de servidores el 24/04. Ventana aparte: el 25 y 26/04 siguen cerrados. Fuente: nota oficial de la Consejería (23/04/2026); no se ha encontrado resolución en el BOC. Fuente: https://www3.gobiernodecanarias.org/noticias/educacion-habilita-el-27-de-abril-como-jornada-adicional-para-la-admision-en-fp-artes-y-ensenanzas-deportivas/. Revisión: codex; decisión: aprobada, ok de Iván.
 
 - 0.2.1-candidato · 2027-01-01 · corrección de fuente ventana #2 (27/04): Resolución 202/2026, folio 3, «Habilitar el día 27 de abril de 2026 como periodo extraordinario de solicitud de plazas». Horas 00:00–23:59: nota oficial Consejería 23/04/2026 (la resolución no da horas). Sin cambio de fechas. Pendiente: evento en registro.json + revisión/ok Iván antes de publicar.
+
+- Licencia: CC BY 4.0 (decisión Iván 2027-01-01; el registro del vault aún dice CC0 — actualizar evento/versión allí antes de publicar). IDs: se mantienen los del registro (cnr-…#n).
