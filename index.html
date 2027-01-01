@@ -66,7 +66,7 @@ nav.pill .slider{position:absolute;z-index:0;top:calc(4*var(--u));height:calc(40
 .pv{width:100%;height:100%;display:flex;flex-direction:column;background:#050810;border-radius:calc(18*var(--u));overflow:hidden;position:relative;
   box-shadow:0 calc(40*var(--u)) calc(90*var(--u)) rgba(0,0,0,.28);font-family:var(--mono);color:#c8d5e8;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .preview:hover .pv{transform:translateY(calc(-6*var(--u)))}
-.pv-top{background:#f59e0b;color:#000;font-size:calc(10*var(--u));font-weight:700;letter-spacing:.12em;padding:calc(5*var(--u)) calc(14*var(--u));display:flex;gap:calc(16*var(--u));white-space:nowrap;overflow:hidden}
+.pv-top{background:#f59e0b;color:#000;font-size:calc(10*var(--u));font-weight:700;letter-spacing:.12em;padding:calc(5*var(--u)) calc(14*var(--u));display:flex;gap:calc(16*var(--u));white-space:nowrap;overflow:hidden;flex-wrap:wrap;row-gap:calc(2*var(--u))}
 .pv-head{display:flex;align-items:center;justify-content:space-between;padding:calc(12*var(--u)) calc(14*var(--u));border-bottom:1px solid #243045}
 .pv-head b{color:#f59e0b;font-size:calc(14*var(--u));letter-spacing:.08em}
 .pv-live{font-size:calc(9*var(--u));color:#10b981;border:1px solid rgba(16,185,129,.35);padding:calc(2*var(--u)) calc(6*var(--u));border-radius:2px;letter-spacing:.1em}
@@ -285,7 +285,7 @@ footer a{color:#cfcfcf}
 
   <a class="preview abs" id="preview" href="/radar/" aria-label="Abrir FP Radar">
     <div class="pv" id="pv">
-      <div class="pv-top" id="pvTicker"><span>TOTAL —</span><span>ALERTAS —</span><span>NORMATIVA —</span><span>CANARIAS —</span><span>NACIONAL —</span></div>
+      <div class="pv-top" id="pvTicker"><span>TOTAL 7773</span><span>RELEVANCIA ALTA 201</span><span>ALERTAS 79</span><span>NORMATIVA 296</span><span>CERTIFICADOS 88</span><span>CANARIAS 3588</span><span>RESTO DE ESPAÑA 3752</span></div>
       <div class="pv-head"><b>FP RADAR</b><span class="pv-live">ÚLTIMOS 30 DÍAS</span></div>
       <div class="pv-kpi">
         <div><small>SEÑALES</small><strong id="k1" style="color:#f59e0b">—</strong></div>
@@ -320,7 +320,7 @@ footer a{color:#cfcfcf}
   <div class="growth abs fx">Martes y viernes <i>✓</i></div>
   <div class="avail abs fx">Nueva edición<br><i></i>cada semana</div>
   <div class="out abs fx">
-    <div class="h"><span>Última edición</span><b>FP al día</b><span id="edFecha">[03.11]</span></div>
+    <div class="h"><span>Última edición</span><b>FP al día</b><span id="edFecha">[01.01]</span></div>
     <a class="card" href="/fp-al-dia/">
       <img src="/marca/fp-al-dia-portada.png" alt="Última edición de FP al día">
       <span class="arrow">↗</span>
