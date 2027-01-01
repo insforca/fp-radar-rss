@@ -234,7 +234,10 @@ footer a{color:#cfcfcf}
   .about p{font-size:15px;line-height:1.55;margin-top:14px;max-width:34ch}
   .about .btn{margin-top:24px;height:48px;padding:0 24px;font-size:15px}
   .preview{margin-top:calc(14*var(--u))}
-  .pv-top{padding:8px 14px;row-gap:4px}
+  /* Ticker amarillo móvil: fuente menor y 2×2 equilibrado (screenshot Ivan 2027-01-01).
+     La base escala con --u (~11px en su teléfono); aquí fijo 10px, sin corte. */
+  .pv-top{font-size:10px;letter-spacing:.04em;line-height:1.35;padding:7px 12px;column-gap:14px;row-gap:3px}
+  .pv-top span{flex:1 1 42%}
   .pv-head{padding:14px}
   .pv-kpi div{padding:12px 14px}
   /* Hero simple: preview corta, máx. 2 señales visibles antes del CTA */
