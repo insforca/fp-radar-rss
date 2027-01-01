@@ -1,15 +1,103 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Datos abiertos · FP al día</title><link rel="stylesheet" href="/sitio.css"></head><body><main>
-<h1>Datos abiertos</h1>
-<p><strong>Beta histórica:</strong> versión 0.2.1, fixture histórico 2026-27 verificado contra fuentes oficiales. No es un feed en tiempo real ni garantiza plazos futuros; cada ventana lleva su fuente y fecha de verificación.</p>
-<p>Conjuntos de datos revisados por personas, con fuente oficial por registro e historial de cambios. Descarga sin registro.</p>
-<h2>Plazos de admisión y matrícula · FP Grado D · Canarias</h2>
-<p>Fixture histórico del curso 2026-27 (versión 0.2.1, beta histórica). Licencia <strong>CC0-1.0</strong>: hechos y enlaces oficiales, sin datos de solicitantes. No es un feed en vivo.</p>
-<ul>
-<li><a href="plazos-grado-d/deadlines.json">deadlines.json</a> — ventanas agrupadas por plazo</li>
-<li><a href="plazos-grado-d/deadlines.csv">deadlines.csv</a> — una fila por ventana</li>
-<li><a href="plazos-grado-d/changelog.md">changelog.md</a> — qué cambió, cuándo y con qué fuente</li>
-<li><a href="plazos-grado-d/guia-importacion.md">guía de importación</a> — actualización por window_id sin duplicados</li>
-</ul>
-<p>Cada ventana lleva su fuente oficial exacta. Horas vacías significan que la fuente no las publica.</p>
-</main></body></html>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datos abiertos · FP al día</title>
+<meta name="description" content="Conjuntos de datos de Formación Profesional revisados por personas, con fuente oficial por registro. Beta histórica: plazos de admisión y matrícula de FP Grado D en Canarias, CC0.">
+<link rel="canonical" href="https://fpaldia.es/datos/">
+<link rel="icon" type="image/png" href="/marca/fp-al-dia-avatar.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="FP al día">
+<meta property="og:title" content="Datos abiertos · FP al día">
+<meta property="og:description" content="Plazos de admisión y matrícula de FP Grado D en Canarias, con fuente oficial por ventana. Beta histórica 0.2.1, CC0.">
+<meta property="og:url" content="https://fpaldia.es/datos/">
+<meta property="og:image" content="https://fpaldia.es/marca/fp-al-dia-portada.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fuentes/FPalDiaTextoA.woff2" as="font" type="font/woff2" crossorigin>
+<script data-goatcounter="https://fpaldia.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+:root{--ink:#111;--paper:#dadada;--sol:#FFC400;--gris:#4a5462;--linea:#d4d9e0;--atl:#0057B8;
+--wide:'Archivo',sans-serif;--ui:'Inter Tight',system-ui,sans-serif;--mono:'JetBrains Mono',ui-monospace,monospace;--ancho:1040px;--radio:14px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--ui);font-size:17px;line-height:1.5;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+a{color:inherit}:focus-visible{outline:3px solid var(--atl);outline-offset:2px}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;max-width:var(--ancho);margin:0 auto;padding:16px 16px 0}
+.pill-nav{display:inline-flex;align-items:center;gap:2px;background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:4px;max-width:100%;overflow-x:auto}
+.pill-nav a{font:600 14px/1 var(--ui);text-decoration:none;padding:0 15px;height:38px;display:flex;align-items:center;border-radius:999px;white-space:nowrap}
+.pill-nav a:hover{background:#eee}.pill-nav a.on{background:var(--ink);color:#fff}
+.contact{display:inline-flex;background:var(--ink);color:#fff;border-radius:999px;padding:11px 18px;font:700 13px/1 var(--wide);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
+.hero{max-width:var(--ancho);margin:0 auto;padding:40px 16px 28px}
+.hero h1{font-family:var(--wide);font-weight:800;font-size:clamp(44px,9vw,104px);line-height:.92;letter-spacing:-.03em;margin:0;text-transform:uppercase}
+.hero h1 .sol{background:var(--ink);color:var(--sol);padding:0 .08em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.lead{max-width:640px;font-size:19px;line-height:1.45;margin:18px 0 0}
+.etiquetas{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.etq{font:400 12px/1 var(--mono);text-transform:uppercase;letter-spacing:.06em;padding:7px 11px;border-radius:999px;background:#fff;border:1px solid var(--ink)}
+.etq.sol{background:var(--sol)}
+main{max-width:var(--ancho);margin:0 auto;padding:0 16px 40px;display:grid;gap:18px}
+.panel{background:#fff;border-radius:var(--radio);padding:26px 24px;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.panel h2{font:800 26px/1.1 var(--wide);text-transform:uppercase;letter-spacing:-.01em;margin:0 0 6px}
+.ayuda{color:var(--gris);font-size:15px;margin:0 0 18px}
+.aviso{border-left:6px solid var(--sol);background:#fff;border-radius:8px;padding:16px 18px;font-size:15px}
+.descargas{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.descarga{display:block;border:1.5px solid var(--ink);border-radius:12px;padding:16px;text-decoration:none;background:#fff}
+.descarga:hover{background:var(--sol)}
+.descarga b{font:700 15px/1.2 var(--mono);display:block}
+.descarga span{color:var(--gris);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{font:700 12px/1.2 var(--wide);text-transform:uppercase;letter-spacing:.05em;text-align:left;padding:10px 8px;border-bottom:2px solid var(--ink)}
+td{padding:10px 8px;border-bottom:1px solid var(--linea);vertical-align:top}
+td.mono{font-family:var(--mono);font-size:13px;white-space:nowrap}
+.tabla{overflow-x:auto}
+footer{max-width:var(--ancho);margin:0 auto;padding:0 16px 36px;color:var(--gris);font-size:14px}
+</style>
+</head>
+<body>
+<div class="topline">
+  <nav class="pill-nav" aria-label="Secciones">
+    <a href="/">Inicio</a><a href="/fp-al-dia/">Newsletter</a><a href="/radar/">FP Radar</a><a href="/empleo/">Empleo</a><a href="/impartir/">Impartir</a><a href="/datos/" class="on" aria-current="page">Datos</a>
+  </nav>
+  <a class="contact" href="mailto:hola@fpaldia.es">Contacto ↗</a>
+</div>
+
+<header class="hero">
+  <h1>Datos <span class="sol">abiertos</span></h1>
+  <p class="lead">Conjuntos de datos revisados por personas, con fuente oficial por registro e historial de cambios. Descarga sin registro.</p>
+  <p class="etiquetas"><span class="etq sol">Beta histórica</span><span class="etq">Versión 0.2.1</span><span class="etq">CC0-1.0</span><span class="etq">Canarias</span></p>
+</header>
+
+<main>
+  <p class="aviso"><strong>Beta histórica:</strong> fixture del curso 2026-27 verificado contra fuentes oficiales. No es un feed en tiempo real ni garantiza plazos futuros; cada ventana lleva su fuente y su fecha de verificación.</p>
+
+  <section class="panel" aria-labelledby="plazos">
+    <h2 id="plazos">Plazos Grado D · Canarias</h2>
+    <p class="ayuda">Admisión y matrícula de FP Grado D (niveles 1, 2 y 3) en centros públicos. Hechos y enlaces oficiales, sin datos de solicitantes. Horas vacías significan que la fuente no las publica.</p>
+    <div class="descargas">
+      <a class="descarga" href="plazos-grado-d/deadlines.json"><b>deadlines.json</b><span>Ventanas agrupadas por plazo</span></a>
+      <a class="descarga" href="plazos-grado-d/deadlines.csv"><b>deadlines.csv</b><span>Una fila por ventana</span></a>
+      <a class="descarga" href="plazos-grado-d/changelog.md"><b>changelog.md</b><span>Qué cambió, cuándo y con qué fuente</span></a>
+      <a class="descarga" href="plazos-grado-d/guia-importacion.md"><b>Guía de importación</b><span>Actualización por window_id, sin duplicados</span></a>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="ventanas">
+    <h2 id="ventanas">Las cuatro ventanas</h2>
+    <p class="ayuda">Curso 2026-27 · zona Atlantic/Canary · estado histórico.</p>
+    <div class="tabla"><table>
+      <thead><tr><th>Ventana</th><th>Fechas</th><th>Fuente oficial</th></tr></thead>
+      <tbody>
+        <tr><td>Solicitud de plaza, primer curso</td><td class="mono">09–24/04/2026</td><td><a href="https://www.gobiernodecanarias.org/boc/2026/039/642.html">BOC, convocatoria y Anexo I</a></td></tr>
+        <tr><td>Solicitud, día extraordinario</td><td class="mono">27/04/2026<br>00:00–23:59</td><td><a href="https://www3.gobiernodecanarias.org/noticias/educacion-habilita-el-27-de-abril-como-jornada-adicional-para-la-admision-en-fp-artes-y-ensenanzas-deportivas/">Nota oficial 23/04</a> · <a href="https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/normativa-internas/20260424-res-202-modificacion-calendario-adimision-fp-y-pruebas-acceso.pdf#page=3">Resolución 202/2026</a></td></tr>
+        <tr><td>Matrícula, continuidad y repetidores</td><td class="mono">22–29/06/2026</td><td><a href="https://www.gobiernodecanarias.org/boc/2026/039/642.html">BOC, Anexo I</a></td></tr>
+        <tr><td>Matrícula, nuevo ingreso</td><td class="mono">02–09/07/2026</td><td><a href="https://www.gobiernodecanarias.org/boc/2026/039/642.html">BOC, Anexo I</a></td></tr>
+      </tbody>
+    </table></div>
+  </section>
+</main>
+
+<footer>FP al día · Datos abiertos en beta. Si importas estos plazos y algo no cuadra con la fuente oficial, escríbenos: <a href="mailto:hola@fpaldia.es">hola@fpaldia.es</a>.</footer>
+</body>
+</html>
