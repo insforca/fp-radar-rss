@@ -219,6 +219,24 @@ footer a{color:#cfcfcf}
   .tc .n{margin-top:calc(18*var(--u))}
   footer{padding:0 calc(16*var(--u)) calc(40*var(--u));flex-direction:column}
 }
+/* Hero móvil ≤640: ritmo respirável (screenshot Ivan 2027-01-01, crammed).
+   Antes (360px): padding 18/15/26, gap único 17, título 59px/.86,
+   kicker→lead 15, lead→CTA 15, CTA→ticker 17.
+   Depois: padding 22/15/33, nav→título ~35, título 54px/.92,
+   título→kicker ~27, kicker→lead 14, lead→CTA 24, CTA→ticker ~31.
+   Laterais intactas (nav sem scroll depende delas); desktop intacto. */
+@media (max-width:640px){
+  .hero{padding:calc(24*var(--u)) calc(16*var(--u)) calc(36*var(--u))}
+  .topline{margin-bottom:calc(18*var(--u))}
+  .title{font-size:calc(58*var(--u));line-height:.92;margin-bottom:calc(10*var(--u))}
+  .about .k{font-size:13px}
+  .about p{font-size:15px;line-height:1.55;margin-top:14px;max-width:34ch}
+  .about .btn{margin-top:24px;height:48px;padding:0 24px;font-size:15px}
+  .preview{margin-top:calc(14*var(--u))}
+  .pv-top{padding:8px 14px;row-gap:4px}
+  .pv-head{padding:14px}
+  .pv-kpi div{padding:12px 14px}
+}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
 }
@@ -254,15 +272,16 @@ footer a{color:#cfcfcf}
 .fc .bar:hover{transform:none;background:#f0f0f0}
 </style>
 <script data-goatcounter="https://fpaldia.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<link rel="stylesheet" href="/nav.css">
 </head>
 <body>
 
 <!-- ═════════ HERO ═════════ -->
 <section class="hero" id="hero">
   <div class="topline">
-    <nav class="pill abs" id="nav" aria-label="Secciones">
+    <nav class="pill-nav pill abs" id="nav" aria-label="Secciones">
       <span class="slider" id="slider"></span>
-      <a href="/" class="on">Inicio</a>
+      <a href="/" class="on" aria-current="page">Inicio</a>
       <a href="/fp-al-dia/">Newsletter</a>
       <a href="/radar/">FP Radar</a>
       <a href="/empleo/">Empleo</a>
@@ -486,5 +505,6 @@ fetch('/fp-al-dia/editions.json').then(function(r){ return r.json(); }).then(fun
   document.getElementById('edFecha').textContent = '[' + f[2] + '.' + f[1] + ']';
 }).catch(function(){});
 </script>
+<script>(function(){var n=document.getElementById("nav");if(!n)return;function f(){n.classList.toggle("has-overflow",n.scrollWidth>n.clientWidth+1)}f();addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f)})();</script>
 </body>
 </html>

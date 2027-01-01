@@ -1,0 +1,20 @@
+/* Nav única fpaldia.es — mesmo markup/CSS em todas as páginas.
+   Markup: <nav class="pill-nav" id="nav" aria-label="Secciones"><span class="slider"></span><a…>Inicio Newsletter FP Radar Empleo Impartir</a></nav> + Contacto fora da pill.
+   Activo: a.on + aria-current="page". Datos vive no rodapé.
+   Móvel 360px sem scroll: texto ~220px (10.5px) + padding links 40px + gaps 4px
+   + padding pill 6px + bordas 3px = ~273px ≤ ~282px disponíveis na homepage
+   (360 − padding hero ~30 − Contacto ícone 40 − gap ~7). Toque: 40px altura. */
+.pill-nav,.pill{box-sizing:border-box;display:inline-flex;align-items:center;gap:2px;background:#fff;border:1.5px solid #111;border-radius:999px;padding:4px;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.pill-nav::-webkit-scrollbar,.pill::-webkit-scrollbar{display:none}
+.pill-nav a,.pill a{flex:0 0 auto;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;color:#111;text-decoration:none;font:500 14px/1 "Inter Tight",system-ui,sans-serif;position:relative;z-index:1}
+.pill-nav a.on,.pill a.on{background:#111;color:#fff}
+.pill-nav a:focus-visible,.pill a:focus-visible{outline:3px solid #FFC400;outline-offset:2px}
+@media(max-width:640px){
+  nav.pill-nav,nav.pill{flex:1 1 auto;min-width:0;gap:1px;padding:3px;overflow:visible;mask-image:none;-webkit-mask-image:none}
+  nav.pill-nav a,nav.pill a{flex:1 1 auto;min-width:0;justify-content:center;text-align:center;padding:0 4px;font-size:10.5px;letter-spacing:-.01em;min-height:40px;height:40px}
+  nav.pill-nav .slider,nav.pill .slider{height:40px;top:3px}
+  .topline .contact{flex:0 0 40px;width:40px;height:40px;min-height:40px;padding:0}
+}
+@media(min-width:641px) and (max-width:1024px){.pill-nav a,.pill a{padding:0 12px;font-size:13.5px}}
+.pill-nav.has-overflow,.pill.has-overflow{mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent)}
+@media(min-width:1025px){.pill-nav,.pill{overflow:visible}}

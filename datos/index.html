@@ -55,6 +55,7 @@ td.mono{font-family:var(--mono);font-size:13px;white-space:nowrap}
 .tabla{overflow-x:auto}
 footer{max-width:var(--ancho);margin:0 auto;padding:0 16px 36px;color:var(--gris);font-size:14px}
 </style>
+<link rel="stylesheet" href="/nav.css">
 </head>
 <body>
 <div class="topline">
@@ -108,5 +109,6 @@ footer{max-width:var(--ancho);margin:0 auto;padding:0 16px 36px;color:var(--gris
 </main>
 
 <footer>FP al día · <a href="/datos/" aria-current="page">Datos</a> abiertos en beta. Si importas estos plazos y algo no cuadra con la fuente oficial, escríbenos: <a href="mailto:hola@fpaldia.es">hola@fpaldia.es</a>.</footer>
+<script>(function(){var n=document.getElementById("nav");if(!n)return;function f(){n.classList.toggle("has-overflow",n.scrollWidth>n.clientWidth+1)}f();addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f)})();</script>
 </body>
 </html>
