@@ -183,10 +183,11 @@ footer a{color:#cfcfcf}
   :root{--u:calc(100vw / 390)}
   .hero{height:auto;padding:calc(20*var(--u)) calc(16*var(--u)) calc(28*var(--u));display:flex;flex-direction:column;gap:calc(18*var(--u))}
   .abs{position:relative;left:auto!important;top:auto!important;right:auto!important}
-  .topline{display:flex;justify-content:space-between;align-items:center}
+  .topline{display:flex;justify-content:space-between;align-items:center;gap:calc(8*var(--u))}
   nav.pill{height:calc(44*var(--u))}
-  nav.pill{width:100%;justify-content:space-between;padding:calc(3*var(--u))}
-  nav.pill a{flex:1 1 0;min-width:0;justify-content:center;text-align:center;white-space:nowrap;font-size:calc(12*var(--u));padding:0 calc(4*var(--u));height:calc(36*var(--u))}
+  nav.pill{flex:1 1 auto;min-width:0;justify-content:flex-start;gap:calc(2*var(--u));padding:calc(3*var(--u));overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav.pill::-webkit-scrollbar{display:none}
+  nav.pill a{flex:0 0 auto;justify-content:center;text-align:center;white-space:nowrap;font-size:calc(12.5*var(--u));padding:0 calc(11*var(--u));height:calc(36*var(--u))}
   nav.pill .largo{display:none}
   nav.pill .corto{display:inline}
   nav.pill .slider{height:calc(36*var(--u))}

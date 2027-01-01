@@ -29,6 +29,7 @@ a{color:inherit}:focus-visible{outline:3px solid var(--atl);outline-offset:2px}
 .pill-nav{display:inline-flex;align-items:center;gap:2px;background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:4px;max-width:100%;overflow-x:auto}
 .pill-nav a{font:600 14px/1 var(--ui);text-decoration:none;padding:0 15px;height:38px;display:flex;align-items:center;border-radius:999px;white-space:nowrap}
 .pill-nav a:hover{background:#eee}.pill-nav a.on{background:var(--ink);color:#fff}
+@media (max-width:640px){.pill-nav{gap:2px;padding:3px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.pill-nav::-webkit-scrollbar{display:none}.pill-nav a{flex:0 0 auto;font-size:12.5px;padding:0 11px;height:36px}}
 .contact{display:inline-flex;background:var(--ink);color:#fff;border-radius:999px;padding:11px 18px;font:700 13px/1 var(--wide);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
 .hero{max-width:var(--ancho);margin:0 auto;padding:40px 16px 28px}
 .hero h1{font-family:var(--wide);font-weight:800;font-size:clamp(44px,9vw,104px);line-height:.92;letter-spacing:-.03em;margin:0;text-transform:uppercase}
