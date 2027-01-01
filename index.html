@@ -183,10 +183,11 @@ footer a{color:#cfcfcf}
   :root{--u:calc(100vw / 390)}
   .hero{height:auto;padding:calc(20*var(--u)) calc(16*var(--u)) calc(28*var(--u));display:flex;flex-direction:column;gap:calc(18*var(--u))}
   .abs{position:relative;left:auto!important;top:auto!important;right:auto!important}
-  .topline{display:flex;justify-content:space-between;align-items:center}
+  .topline{display:flex;justify-content:space-between;align-items:center;gap:calc(8*var(--u))}
   nav.pill{height:calc(44*var(--u))}
-  nav.pill{width:100%;justify-content:space-between;padding:calc(3*var(--u))}
-  nav.pill a{flex:1 1 0;min-width:0;justify-content:center;text-align:center;white-space:nowrap;font-size:calc(12*var(--u));padding:0 calc(4*var(--u));height:calc(36*var(--u))}
+  nav.pill{flex:1 1 auto;min-width:0;justify-content:flex-start;gap:calc(2*var(--u));padding:calc(3*var(--u));overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav.pill::-webkit-scrollbar{display:none}
+  nav.pill a{flex:0 0 auto;justify-content:center;text-align:center;white-space:nowrap;font-size:calc(12.5*var(--u));padding:0 calc(11*var(--u));height:calc(36*var(--u))}
   nav.pill .largo{display:none}
   nav.pill .corto{display:inline}
   nav.pill .slider{height:calc(36*var(--u))}
@@ -265,7 +266,7 @@ footer a{color:#cfcfcf}
       <a href="/fp-al-dia/">Newsletter</a>
       <a href="/radar/">FP Radar</a>
       <a href="/empleo/">Empleo</a>
-      <a href="/impartir/">Impartir</a><a href="/datos/">Datos</a>
+      <a href="/impartir/">Impartir</a>
           </nav>
     <a class="btn contact abs fx" href="mailto:hola@fpaldia.es" aria-label="Contacto"><span class="t">Contacto</span> ↗</a>
   </div>
@@ -293,7 +294,7 @@ footer a{color:#cfcfcf}
         <div><small>ALERTAS</small><strong id="k3" style="color:#ef4444">—</strong></div>
         <div><small>30 DÍAS</small><strong id="k4" style="color:#10b981">—</strong></div>
       </div>
-      <p class="pv-note" style="margin:6px 0 0;font-size:11px;line-height:1.45;opacity:.75">El IOS es nuestro índice interno (0–100) de relevancia y oportunidad de cada señal; a partir de 80 la consideramos relevancia alta. La relevancia media muestra el nivel general de las señales de los últimos 30 días. *Último valor conocido si no se puede actualizar.</p>
+      <p class="pv-note" style="margin:6px 0 0;font-size:11px;line-height:1.45;opacity:.75">El IOS es nuestro índice interno (0–100) de relevancia y oportunidad de cada señal; a partir de 80 la consideramos relevancia alta. La relevancia media muestra el nivel general de las señales de los últimos 30 días. <span id="k2FallbackNote">*Último valor conocido si no se puede actualizar.</span></p>
       <div class="pv-rows"><div class="pv-track" id="pvTrack"></div></div>
       <span class="pv-cta">Abrir el dashboard ↗</span>
     </div>
@@ -382,7 +383,7 @@ footer a{color:#cfcfcf}
 
 <footer>
   <span>FP al día · Hecho en Canarias · 2026</span>
-  <span><a href="/fp-al-dia/">Newsletter</a> · <a href="/fp-al-dia/archivo/">Archivo</a> · <a href="/radar/">FP Radar</a> · <a href="https://chat.whatsapp.com/EraM00Gx2GlJQ0YQKhS345" target="_blank" rel="noopener">WhatsApp</a> · <a href="/fp-al-dia/rss/">RSS</a></span>
+  <span><a href="/fp-al-dia/">Newsletter</a> · <a href="/fp-al-dia/archivo/">Archivo</a> · <a href="/radar/">FP Radar</a> · <a href="https://chat.whatsapp.com/EraM00Gx2GlJQ0YQKhS345" target="_blank" rel="noopener">WhatsApp</a> · <a href="/fp-al-dia/rss/">RSS</a> · <a href="/datos/">Datos</a></span>
 </footer>
 
 <script>
@@ -428,7 +429,7 @@ footer a{color:#cfcfcf}
   fetch('/radar/radar.json', {cache:'no-cache'}).then(function(r){ return r.json(); }).then(function(data){
     var s = data.stats || {}, rows = data.rows || [];
     document.getElementById('pvTicker').innerHTML = ['TOTAL ' + fmt(s.total), 'RELEVANCIA MEDIA ' + s.relevanciaMedia, 'ALERTAS ' + fmt(s.alertas), 'NORMATIVA ' + fmt(s.legislacion), 'CERTIFICADOS ' + fmt(s.certificados), 'CANARIAS ' + fmt(s.canarias), 'RESTO DE ESPAÑA ' + fmt(s.nacional)].map(function(x){ return '<span>' + x + '</span>'; }).join('');
-    document.getElementById('k1').textContent = fmt(s.total); document.getElementById('k2').textContent = s.relevanciaMedia;
+    document.getElementById('k1').textContent = fmt(s.total); var k2=document.getElementById('k2'); k2.textContent = s.relevanciaMedia; k2.removeAttribute('title'); k2.removeAttribute('aria-label'); var fn=document.getElementById('k2FallbackNote'); if(fn) fn.style.display='none';
     document.getElementById('k3').textContent = fmt(s.alertas); document.getElementById('k4').textContent = fmt(rows.length);
     document.getElementById('cTotal').dataset.n = s.total; document.getElementById('c30').dataset.n = rows.length;
     document.getElementById('t1').dataset.n = s.total;
