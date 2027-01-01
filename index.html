@@ -219,6 +219,24 @@ footer a{color:#cfcfcf}
   .tc .n{margin-top:calc(18*var(--u))}
   footer{padding:0 calc(16*var(--u)) calc(40*var(--u));flex-direction:column}
 }
+/* Hero móvil ≤640: ritmo respirável (screenshot Ivan 2027-01-01, crammed).
+   Antes (360px): padding 18/15/26, gap único 17, título 59px/.86,
+   kicker→lead 15, lead→CTA 15, CTA→ticker 17.
+   Depois: padding 22/15/33, nav→título ~35, título 54px/.92,
+   título→kicker ~27, kicker→lead 14, lead→CTA 24, CTA→ticker ~31.
+   Laterais intactas (nav sem scroll depende delas); desktop intacto. */
+@media (max-width:640px){
+  .hero{padding:calc(24*var(--u)) calc(16*var(--u)) calc(36*var(--u))}
+  .topline{margin-bottom:calc(18*var(--u))}
+  .title{font-size:calc(58*var(--u));line-height:.92;margin-bottom:calc(10*var(--u))}
+  .about .k{font-size:13px}
+  .about p{font-size:15px;line-height:1.55;margin-top:14px;max-width:34ch}
+  .about .btn{margin-top:24px;height:48px;padding:0 24px;font-size:15px}
+  .preview{margin-top:calc(14*var(--u))}
+  .pv-top{padding:8px 14px;row-gap:4px}
+  .pv-head{padding:14px}
+  .pv-kpi div{padding:12px 14px}
+}
 @media (prefers-reduced-motion:reduce){
   *{transition:none!important;animation:none!important}
 }
