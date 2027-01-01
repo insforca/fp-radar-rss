@@ -4,5 +4,5 @@ Dataset histórico 2026-27 (fixture), CC0-1.0, zona Atlantic/Canary. No es suscr
 2. Clave estable: `window_id`. Reimportar la misma versión no duplica: actualiza la fila con ese ID.
 3. Una corrección cambia la misma ventana y sube `revision`; un día aparte es una ventana nueva (ej. 27/04 es `#2`, 25–26/04 quedan cerrados).
 4. Públicos distintos nunca se combinan: matrícula continuidad/repetidor y nuevo ingreso son plazos separados.
-5. Horas vacías = la fuente no las publica; no inferir cierre. `fuente_url` por ventana sobrevive a la importación: consérvala.
+5. Horas vacías = la fuente no las publica; no inferir cierre. `fuente_url` por ventana sobrevive a la importación: consérvala. `fuente_complementaria_url` (si existe) respalda el registro; en 27/04 la nota da cita y horas, la Resolución 202/2026 habilita el día.
 Ejemplo abril: baseline 9–24/04 (sin hora) → actualización añade solo 27/04 00:00–23:59 → repetir actualización deja 4 ventanas, sin duplicados.

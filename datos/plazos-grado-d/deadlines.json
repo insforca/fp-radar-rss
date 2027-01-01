@@ -25,7 +25,8 @@
      "verificado": "2026-12-20",
      "estado": "historico",
      "revision": 1,
-     "fuente_cita": "Del 9 al 24 de abril Periodo de solicitud de plazas para los Grados D correspondientes a los Ciclos Formativos de Grado Básico (nivel 1), Grado Medio (nivel 2) y Grado Superior (nivel 3) y dobles titulaciones de formación profesional establecidas con el Plan de Estudios a 3 cursos académicos."
+     "fuente_cita": "Del 9 al 24 de abril Periodo de solicitud de plazas para los Grados D correspondientes a los Ciclos Formativos de Grado Básico (nivel 1), Grado Medio (nivel 2) y Grado Superior (nivel 3) y dobles titulaciones de formación profesional establecidas con el Plan de Estudios a 3 cursos académicos.",
+     "fuente_complementaria_url": null
     },
     {
      "window_id": "cnr-admision-fp-grado-d:2026-27:solicitud:solicitantes#2",
@@ -34,12 +35,14 @@
      "hora_inicio": "00:00",
      "hora_fin": "23:59",
      "zona_horaria": "Atlantic/Canary",
-     "fuente_url": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/normativa-internas/20260424-res-202-modificacion-calendario-adimision-fp-y-pruebas-acceso.pdf",
+     "fuente_url": "https://www3.gobiernodecanarias.org/noticias/educacion-habilita-el-27-de-abril-como-jornada-adicional-para-la-admision-en-fp-artes-y-ensenanzas-deportivas/",
      "tramite_url": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/9174",
      "verificado": "2027-01-01",
      "estado": "historico",
      "revision": 2,
-     "fuente_cita": "el plazo se mantiene operativo durante el viernes 24 de abril y se incorpora el lunes 27 de abril, en el que la aplicación estará disponible desde las 00:00 hasta las 23:59 horas, permaneciendo cerrado el sistema durante el fin de semana"
+     "fuente_cita": "el plazo se mantiene operativo durante el viernes 24 de abril y se incorpora el lunes 27 de abril, en el que la aplicación estará disponible desde las 00:00 hasta las 23:59 horas, permaneciendo cerrado el sistema durante el fin de semana",
+     "fuente_complementaria_url": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/normativa-internas/20260424-res-202-modificacion-calendario-adimision-fp-y-pruebas-acceso.pdf#page=3",
+     "fuente_complementaria_cita": "Resolución 202/2026, folio 3: «Habilitar el día 27 de abril de 2026 como periodo extraordinario de solicitud de plazas»."
     }
    ]
   },
@@ -64,7 +67,8 @@
      "verificado": "2026-12-20",
      "estado": "historico",
      "revision": 1,
-     "fuente_cita": "Del 22 de junio al 29 de junio Plazo de matrícula para el alumnado de continuidad y repetidor (1º curso)."
+     "fuente_cita": "Del 22 de junio al 29 de junio Plazo de matrícula para el alumnado de continuidad y repetidor (1º curso).",
+     "fuente_complementaria_url": null
     }
    ]
   },
@@ -89,7 +93,8 @@
      "verificado": "2026-12-20",
      "estado": "historico",
      "revision": 1,
-     "fuente_cita": "Del 2 al 9 de julio Plazo de matrícula de nuevo ingreso"
+     "fuente_cita": "Del 2 al 9 de julio Plazo de matrícula de nuevo ingreso",
+     "fuente_complementaria_url": null
     }
    ]
   }
