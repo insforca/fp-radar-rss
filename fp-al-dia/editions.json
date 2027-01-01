@@ -2685,6 +2685,108 @@
     "oposiciones": [],
     "abiertas": []
    }
+  },
+  {
+   "date": "2027-01-01",
+   "headline": "Aprobado el decreto extremeño que regula la oferta de FP para trabajadores desempleados",
+   "items": [
+    {
+     "trend": "warn",
+     "titular": "Aprobado el decreto extremeño que regula la oferta de FP para trabajadores desempleados",
+     "ambito": "Extremadura",
+     "por_que": "Cambio normativo: conviene ver cómo afecta a centros, docentes y alumnado.",
+     "fuente": "Región Digital · regiondigital.com",
+     "url": "https://www.regiondigital.com/noticias/juventud/440659-aprobado-el-decreto-extremeno-que-regula-la-oferta-de-fp-para-trabajadores-desempleados.html",
+     "tema": "Normativa"
+    },
+    {
+     "trend": "eq",
+     "titular": "Plantilla de funcionamiento de los centros docentes públicos para el curso 2026/27",
+     "ambito": "Andalucía",
+     "por_que": "",
+     "fuente": "ANPE Andalucía · anpeandalucia.es",
+     "url": "https://anpeandalucia.es/notices/14604/Plantilla-de-funcionamiento-de-los-centros-docentes-p%C3%BAblicos-para-el-curso-202627",
+     "tema": "Profesorado"
+    },
+    {
+     "trend": "eq",
+     "titular": "Empleo industria verde: España abre 560.000 plazas en renovables y electrificación",
+     "ambito": "España",
+     "por_que": "",
+     "fuente": "Diario Que! · que.es",
+     "url": "https://www.que.es/2026/12/29/empleo-industria-verde-560000-plazas/",
+     "tema": "Empleo"
+    },
+    {
+     "trend": "up",
+     "titular": "Julia Rosales, de Medina Sidonia, logra uno de los Premios Extraordinarios de FP de Grado",
+     "ambito": "España",
+     "por_que": "",
+     "fuente": "Ser La Janda · serlajanda.com",
+     "url": "https://serlajanda.com/julia-rosales-de-medina-sidonia-logra-uno-de-los-premios-extraordinarios-de-fp-de-grado-superior-de-andalucia/",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "up",
+     "titular": "La Junta de Andalucía convoca becas de hasta 6.000 euros para estudiantes de Bachillerato y FP",
+     "ambito": "Andalucía",
+     "por_que": "",
+     "fuente": "El Correo de Andalucía · elcorreoweb.es",
+     "url": "https://www.elcorreoweb.es/andalucia/2026/12/30/junta-andalucia-convoca-becas-6-137926759.html",
+     "tema": "Convocatoria"
+    },
+    {
+     "trend": "eq",
+     "titular": "El Ayuntamiento de Toro pondrá en marcha el programa mixto de empleo y formación",
+     "ambito": "Castilla y León",
+     "por_que": "",
+     "fuente": "El Día de Zamora · eldiadezamora.es",
+     "url": "https://eldiadezamora.es/art/74050/el-ayuntamiento-de-toro-pondra-en-marcha-el-programa-mixto-de-empleo-y-formacion",
+     "tema": "Empleo"
+    },
+    {
+     "trend": "eq",
+     "titular": "La tasa de afiliación de los cántabros con grado medio de FP llega al 65,5% a los cuatro",
+     "ambito": "Cantabria",
+     "por_que": "",
+     "fuente": "Europa Press · europapress.es",
+     "url": "https://www.europapress.es/cantabria/noticia-tasa-afiliacion-cantabros-grado-medio-fp-llega-655-cuatro-anos-acabar-estudios-20261228113656.html",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "Consellería de Educación, Ciencia, Universidades y Formación Profesional",
+     "ambito": "Galicia",
+     "por_que": "",
+     "fuente": "Xunta de Galicia · xunta.gal",
+     "url": "https://www.xunta.gal/dog/Publicados/2026/20261228/AnuncioG0761-151226-0004_es.html",
+     "tema": "FP"
+    },
+    {
+     "trend": "eq",
+     "titular": "Educación selecciona doce proyectos de innovación aplicada en la FP",
+     "ambito": "Extremadura",
+     "por_que": "",
+     "fuente": "extremeña para el ... · extremadura.com",
+     "url": "https://www.extremadura.com/noticias/2026/12/28/educacion-selecciona-doce-proyectos-de-innovacion-aplicada-en-la-fp-extremena-para-el-curso-2026-2027",
+     "tema": "Centros"
+    },
+    {
+     "trend": "eq",
+     "titular": "Cataluña incorpora 31 orientadores profesionales a 26 centros de FP",
+     "ambito": "Cataluña",
+     "por_que": "",
+     "fuente": "integrada - Merca2.es · merca2.es",
+     "url": "https://www.merca2.es/2026/12/30/cataluna-incorpora-31-orientadores-profesionales-a-26-centros-de-fp-integrada-2595521/",
+     "tema": "Centros"
+    }
+   ],
+   "boletines": {
+    "canarias": [],
+    "espana": [],
+    "oposiciones": [],
+    "abiertas": []
+   }
   }
  ]
 }
