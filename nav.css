@@ -4,7 +4,7 @@
    Móvel 360px sem scroll: texto ~220px (10.5px) + padding links 40px + gaps 4px
    + padding pill 6px + bordas 3px = ~273px ≤ ~282px disponíveis na homepage
    (360 − padding hero ~30 − Contacto ícone 40 − gap ~7). Toque: 40px altura. */
-.pill-nav,.pill{box-sizing:border-box;display:inline-flex;align-items:center;gap:2px;background:#fff;border:1.5px solid #111;border-radius:999px;padding:4px;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent)}
+.pill-nav,.pill{box-sizing:border-box;display:inline-flex;align-items:center;gap:2px;background:#fff;border:1.5px solid #111;border-radius:999px;padding:4px;max-width:100%;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .pill-nav::-webkit-scrollbar,.pill::-webkit-scrollbar{display:none}
 .pill-nav a,.pill a{flex:0 0 auto;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;color:#111;text-decoration:none;font:500 14px/1 "Inter Tight",system-ui,sans-serif;position:relative;z-index:1}
 .pill-nav a.on,.pill a.on{background:#111;color:#fff}
@@ -16,4 +16,5 @@
   .topline .contact{flex:0 0 40px;width:40px;height:40px;min-height:40px;padding:0}
 }
 @media(min-width:641px) and (max-width:1024px){.pill-nav a,.pill a{padding:0 12px;font-size:13.5px}}
-@media(min-width:1025px){.pill-nav,.pill{mask-image:none;-webkit-mask-image:none;overflow:visible}}
+.pill-nav.has-overflow,.pill.has-overflow{mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 18px),transparent)}
+@media(min-width:1025px){.pill-nav,.pill{overflow:visible}}

@@ -281,7 +281,7 @@ footer a{color:#cfcfcf}
   <div class="topline">
     <nav class="pill-nav pill abs" id="nav" aria-label="Secciones">
       <span class="slider" id="slider"></span>
-      <a href="/" class="on">Inicio</a>
+      <a href="/" class="on" aria-current="page">Inicio</a>
       <a href="/fp-al-dia/">Newsletter</a>
       <a href="/radar/">FP Radar</a>
       <a href="/empleo/">Empleo</a>
@@ -505,5 +505,6 @@ fetch('/fp-al-dia/editions.json').then(function(r){ return r.json(); }).then(fun
   document.getElementById('edFecha').textContent = '[' + f[2] + '.' + f[1] + ']';
 }).catch(function(){});
 </script>
+<script>(function(){var n=document.getElementById("nav");if(!n)return;function f(){n.classList.toggle("has-overflow",n.scrollWidth>n.clientWidth+1)}f();addEventListener("resize",f);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(f)})();</script>
 </body>
 </html>
