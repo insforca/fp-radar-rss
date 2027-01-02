@@ -37,4 +37,4 @@ trámite confirmado; nunca un enlace muerto.
 nueva. `0.2.1/SHA256SUMS` permite verificar cada fichero
 (`sha256sum -c SHA256SUMS`). Licencia junto a los datos: `CC0.txt`.
 
-Semántica de disponibilidad: cierre desconocido ≠ abierto. Solo consta el instante de apertura; después, disponibilidad desconocida. Condicionado a vacantes tampoco equivale a abierto: depende de plazas y de no haber lista de reserva. Solicitudes tardías y matrículas son fases/ventanas distintas.
+Semántica de disponibilidad: cierre desconocido ≠ abierto. Solo consta el instante de apertura; después, disponibilidad desconocida. Condicionado a vacantes tampoco equivale a abierto: depende de plazas y de no haber lista de reserva. Solicitudes tardías y matrículas son fases/ventanas distintas. Una ventana en_revision por conflicto de fuentes nunca consta abierta.
