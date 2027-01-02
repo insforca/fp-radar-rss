@@ -3,7 +3,6 @@
  "licencia": "CC0-1.0",
  "version": "0.3.0",
  "zona_horaria": "Atlantic/Canary",
- "aviso": "BORRADOR: incluye ventanas sin revisar. No usar.",
  "plazos": [
   {
    "deadline_id": "cnr-admision-fp-grado-d:2026-27:solicitud:solicitantes",
@@ -192,5 +191,5 @@
    ]
   }
  ],
- "nota": "BORRADOR pendiente de revisión formal y OK de Iván. Añade completar grupos de julio (condicionado a vacantes) y septiembre (recogida condicionada y apertura de matrícula sin cierre conocido); tipo_cierre explícito en todas las ventanas."
+ "nota": "Añade completar grupos de julio (condicionado a vacantes) y septiembre (recogida condicionada y apertura de matrícula sin cierre conocido); tipo_cierre explícito en todas las ventanas. Revisión formal favorable y OK de Iván el 02/01/2027."
 }
