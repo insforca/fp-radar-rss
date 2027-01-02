@@ -16,13 +16,18 @@ separados: Educación, SCE, SEPE…) × público (empleados/desempleados/ambos)
 `cnr-` = Canarias). IDs estables: un cambio de fecha/hora/entidad genera
 `revision`, nunca un ID nuevo.
 
-## tipo_cierre (obligatorio desde que entren julio/septiembre)
+## tipo_cierre (obligatorio en toda versión posterior a 0.2.1)
 - `confirmado` — la fuente publica apertura y cierre (`fin` obligatorio).
 - `apertura_sin_cierre_conocido` — apertura publicada, cierre no consta:
-  `fin: null` declarado (p. ej. matrícula septiembre, abre 08/09 08:00).
+  `fin: null` y `hora_fin: null` declarados (p. ej. matrícula septiembre,
+  abre 08/09 08:00). El validador rechaza cualquier cierre inventado.
 - `condicionado_a_vacantes` — solo si hay vacantes y sin lista de reserva,
   con `condicion` en texto (p. ej. julio 10–28/07 fuera de plazo;
   septiembre recogida 1–4/09). Distinto de confirmar peticiones en reserva.
+
+La regla no es solo documental: el schema la impone por versión
+(0.2.1 exenta, posteriores no) y el validador del exportador del vault
+la impone al exportar, con pruebas de julio y septiembre.
 
 Horas vacías = la fuente no las publica. `tramite_url: null` si no hay
 trámite confirmado; nunca un enlace muerto.
