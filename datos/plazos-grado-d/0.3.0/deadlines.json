@@ -1,0 +1,196 @@
+{
+ "dataset": "Plazos de admisión y matrícula · FP Grado D sostenida con fondos públicos · Canarias",
+ "licencia": "CC0-1.0",
+ "version": "0.3.0",
+ "zona_horaria": "Atlantic/Canary",
+ "aviso": "BORRADOR: incluye ventanas sin revisar. No usar.",
+ "plazos": [
+  {
+   "deadline_id": "cnr-admision-fp-grado-d:2026-27:solicitud:solicitantes",
+   "procedimiento": "Admisión del alumnado en Ciclos Formativos de Grado Básico, Medio y Superior (Grado D, niveles 1, 2 y 3) y dobles titulaciones de una secuencia",
+   "curso": "2026-27",
+   "nivel": "Grado D, niveles 1, 2 y 3",
+   "modalidad": "presencial y a distancia (semipresencial y virtual)",
+   "fase": "solicitud",
+   "publico": "personas que solicitan plaza en primer curso",
+   "ventanas": [
+    {
+     "window_id": "cnr-admision-fp-grado-d:2026-27:solicitud:solicitantes#1",
+     "inicio": "2026-04-09",
+     "fin": "2026-04-24",
+     "tipo_cierre": "confirmado",
+     "condicion": null,
+     "hora_inicio": null,
+     "hora_fin": null,
+     "zona_horaria": "Atlantic/Canary",
+     "fuente_url": "https://www.gobiernodecanarias.org/boc/2026/039/642.html",
+     "fuente_complementaria_url": null,
+     "tramite_url": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/9174",
+     "verificado": "2027-01-02",
+     "estado": "historico",
+     "revision": 2,
+     "fuente_cita": "Del 9 al 24 de abril Periodo de solicitud de plazas para los Grados D correspondientes a los Ciclos Formativos de Grado Básico (nivel 1), Grado Medio (nivel 2) y Grado Superior (nivel 3) y dobles titulaciones de formación profesional establecidas con el Plan de Estudios a 3 cursos académicos."
+    },
+    {
+     "window_id": "cnr-admision-fp-grado-d:2026-27:solicitud:solicitantes#2",
+     "inicio": "2026-04-27",
+     "fin": "2026-04-27",
+     "tipo_cierre": "confirmado",
+     "condicion": null,
+     "hora_inicio": "00:00",
+     "hora_fin": "23:59",
+     "zona_horaria": "Atlantic/Canary",
+     "fuente_url": "https://www3.gobiernodecanarias.org/noticias/educacion-habilita-el-27-de-abril-como-jornada-adicional-para-la-admision-en-fp-artes-y-ensenanzas-deportivas/",
+     "fuente_complementaria_url": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/educacion/web/_galerias/descargas/normativa-internas/20260424-res-202-modificacion-calendario-adimision-fp-y-pruebas-acceso.pdf#page=3",
+     "tramite_url": "https://sede.gobiernodecanarias.org/sede/procedimientos_servicios/tramites/9174",
+     "verificado": "2027-01-02",
+     "estado": "historico",
+     "revision": 3,
+     "fuente_cita": "el plazo se mantiene operativo durante el viernes 24 de abril y se incorpora el lunes 27 de abril, en el que la aplicación estará disponible desde las 00:00 hasta las 23:59 horas, permaneciendo cerrado el sistema durante el fin de semana",
+     "fuente_complementaria_cita": "Resolución 202/2026, folio 3: «Habilitar el día 27 de abril de 2026 como periodo extraordinario de solicitud de plazas»."
+    }
+   ]
+  },
+  {
+   "deadline_id": "cnr-completar-grupos-fp-grado-d:2026-27:matricula:asignados-septiembre",
+   "procedimiento": "Completar matrícula de grupos de FP Grado D (septiembre)",
+   "curso": "2026-27",
+   "nivel": "Grado D, niveles 1, 2 y 3",
+   "modalidad": "presencial y a distancia (semipresencial y virtual)",
+   "fase": "matrícula",
+   "publico": "alumnado con plaza asignada en septiembre",
+   "ventanas": [
+    {
+     "window_id": "cnr-completar-grupos-fp-grado-d:2026-27:matricula:asignados-septiembre#1",
+     "inicio": "2026-09-08",
+     "fin": null,
+     "tipo_cierre": "apertura_sin_cierre_conocido",
+     "condicion": null,
+     "hora_inicio": "08:00",
+     "hora_fin": null,
+     "zona_horaria": "Atlantic/Canary",
+     "fuente_url": "https://www.gobiernodecanarias.org/boc/2026/039/642.html",
+     "fuente_complementaria_url": null,
+     "tramite_url": null,
+     "verificado": "2027-01-02",
+     "estado": "historico",
+     "revision": 1,
+     "fuente_cita": "8 septiembre Apertura de formulario de matrícula única (08:00h)"
+    }
+   ]
+  },
+  {
+   "deadline_id": "cnr-completar-grupos-fp-grado-d:2026-27:recogida-peticiones:vacantes-sin-reserva",
+   "procedimiento": "Completar matrícula de grupos de FP Grado D (septiembre)",
+   "curso": "2026-27",
+   "nivel": "Grado D, niveles 1, 2 y 3",
+   "modalidad": "presencial y a distancia (semipresencial y virtual)",
+   "fase": "recogida de peticiones",
+   "publico": "personas que presentan petición en enseñanzas con vacantes y sin lista de reserva",
+   "ventanas": [
+    {
+     "window_id": "cnr-completar-grupos-fp-grado-d:2026-27:recogida-peticiones:vacantes-sin-reserva#1",
+     "inicio": "2026-09-01",
+     "fin": "2026-09-04",
+     "tipo_cierre": "condicionado_a_vacantes",
+     "condicion": "Solo para enseñanzas en las que existan vacantes y no exista lista de reserva, en el centro correspondiente. Asignación de plazas el 7/09 según vacantes.",
+     "hora_inicio": null,
+     "hora_fin": null,
+     "zona_horaria": "Atlantic/Canary",
+     "fuente_url": "https://www.gobiernodecanarias.org/boc/2026/039/642.html",
+     "fuente_complementaria_url": null,
+     "tramite_url": null,
+     "verificado": "2027-01-02",
+     "estado": "historico",
+     "revision": 1,
+     "fuente_cita": "Del 1 al 4 septiembre Recogida de peticiones, por aplicación informática para las enseñanzas en las que existan vacantes y no exista lista de reserva, en el centro correspondiente. 7 septiembre Asignación de plazas según vacantes."
+    }
+   ]
+  },
+  {
+   "deadline_id": "cnr-completar-grupos-fp-grado-d:2026-27:solicitud-fuera-plazo:vacantes-sin-reserva",
+   "procedimiento": "Completar matrícula de grupos de FP Grado D (julio)",
+   "curso": "2026-27",
+   "nivel": "Grado D, niveles 1, 2 y 3",
+   "modalidad": "presencial y a distancia (semipresencial y virtual)",
+   "fase": "solicitud fuera de plazo",
+   "publico": "personas que solicitan plaza fuera de plazo en estudios con vacantes y sin lista de reserva",
+   "ventanas": [
+    {
+     "window_id": "cnr-completar-grupos-fp-grado-d:2026-27:solicitud-fuera-plazo:vacantes-sin-reserva#1",
+     "inicio": "2026-07-10",
+     "fin": "2026-07-28",
+     "tipo_cierre": "condicionado_a_vacantes",
+     "condicion": "Solo en estudios con plazas vacantes y sin listas de reserva, hasta completar los grupos por orden de registro de entrada. Distinto de la confirmación de peticiones en listas de reserva del 10 al 14/07.",
+     "hora_inicio": null,
+     "hora_fin": null,
+     "zona_horaria": "Atlantic/Canary",
+     "fuente_url": "https://www.gobiernodecanarias.org/boc/2026/039/642.html",
+     "fuente_complementaria_url": null,
+     "tramite_url": null,
+     "verificado": "2027-01-02",
+     "estado": "historico",
+     "revision": 1,
+     "fuente_cita": "10 al 28 de julio Aquellos estudios que, finalizado el plazo de matrícula, posean plazas vacantes y no tengan listas de reserva aceptarán solicitudes fuera de plazo hasta completar los grupos por orden de registro de entrada."
+    }
+   ]
+  },
+  {
+   "deadline_id": "cnr-matricula-fp-grado-d:2026-27:matricula:continuidad-repetidor-1",
+   "procedimiento": "Matrícula en Ciclos Formativos de Grado D",
+   "curso": "2026-27",
+   "nivel": "Grado D, niveles 1, 2 y 3",
+   "modalidad": "presencial y a distancia (semipresencial y virtual)",
+   "fase": "matrícula",
+   "publico": "alumnado de continuidad y repetidor de primer curso",
+   "ventanas": [
+    {
+     "window_id": "cnr-matricula-fp-grado-d:2026-27:matricula:continuidad-repetidor-1#1",
+     "inicio": "2026-06-22",
+     "fin": "2026-06-29",
+     "tipo_cierre": "confirmado",
+     "condicion": null,
+     "hora_inicio": null,
+     "hora_fin": null,
+     "zona_horaria": "Atlantic/Canary",
+     "fuente_url": "https://www.gobiernodecanarias.org/boc/2026/039/642.html",
+     "fuente_complementaria_url": null,
+     "tramite_url": null,
+     "verificado": "2027-01-02",
+     "estado": "historico",
+     "revision": 2,
+     "fuente_cita": "Del 22 de junio al 29 de junio Plazo de matrícula para el alumnado de continuidad y repetidor (1º curso)."
+    }
+   ]
+  },
+  {
+   "deadline_id": "cnr-matricula-fp-grado-d:2026-27:matricula:nuevo-ingreso",
+   "procedimiento": "Matrícula en Ciclos Formativos de Grado D",
+   "curso": "2026-27",
+   "nivel": "Grado D, niveles 1, 2 y 3",
+   "modalidad": "presencial y a distancia (semipresencial y virtual)",
+   "fase": "matrícula",
+   "publico": "alumnado de nuevo ingreso admitido",
+   "ventanas": [
+    {
+     "window_id": "cnr-matricula-fp-grado-d:2026-27:matricula:nuevo-ingreso#1",
+     "inicio": "2026-07-02",
+     "fin": "2026-07-09",
+     "tipo_cierre": "confirmado",
+     "condicion": null,
+     "hora_inicio": null,
+     "hora_fin": null,
+     "zona_horaria": "Atlantic/Canary",
+     "fuente_url": "https://www.gobiernodecanarias.org/boc/2026/039/642.html",
+     "fuente_complementaria_url": null,
+     "tramite_url": null,
+     "verificado": "2027-01-02",
+     "estado": "historico",
+     "revision": 2,
+     "fuente_cita": "Del 2 al 9 de julio Plazo de matrícula de nuevo ingreso"
+    }
+   ]
+  }
+ ],
+ "nota": "BORRADOR pendiente de revisión formal y OK de Iván. Añade completar grupos de julio (condicionado a vacantes) y septiembre (recogida condicionada y apertura de matrícula sin cierre conocido); tipo_cierre explícito en todas las ventanas."
+}
