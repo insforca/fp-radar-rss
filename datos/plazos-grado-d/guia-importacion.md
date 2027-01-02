@@ -9,4 +9,6 @@ Ejemplo abril: baseline 9–24/04 (sin hora) → actualización añade solo 27/0
 
 ## Estado y validación
 
-Versión 0.2.1, beta histórica (fixture 2026-27), no un feed en tiempo real. Importación validada el 2027-01-01 en un calendario Google desechable vía API (iCalUID = `window_id`): baseline 3 → delta 27/04 → 4 → repetición → 4, sin duplicados. No se validó la carga de ficheros ICS desde la interfaz de Google Calendar.
+Versión 0.3.0 aprobada el 02/01/2027, beta histórica (fixture 2026-27), no un feed en tiempo real. tipo_cierre distingue cierre confirmado, apertura sin cierre conocido (fin/hora_fin null) y condicionado a vacantes. Importación validada el 2027-01-01 en un calendario Google desechable vía API (iCalUID = `window_id`): baseline 3 → delta 27/04 → 4 → repetición → 4, sin duplicados. No se validó la carga de ficheros ICS desde la interfaz de Google Calendar.
+
+No interpretes `fin: null` como abierto indefinidamente: disponibilidad posterior a la apertura desconocida. `condicionado_a_vacantes` exige comprobar plazas; no es abierto sin más.
