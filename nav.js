@@ -26,7 +26,7 @@
   });
   nav.addEventListener("mouseleave", function () { mover(actual); });
   nav.addEventListener("focusout", function (e) { if (!nav.contains(e.relatedTarget)) mover(actual); });
-  window.addEventListener("resize", function () { mover(actual); });
+  function desborda(){nav.classList.toggle("has-overflow",nav.scrollWidth>nav.clientWidth+1)} desborda(); window.addEventListener("resize", function () { mover(actual); desborda(); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { mover(actual); });
 })();
 
