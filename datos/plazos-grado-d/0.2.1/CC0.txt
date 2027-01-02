@@ -1,0 +1,11 @@
+CC0 1.0 Universal (CC0 1.0) — Dedicación al Dominio Público
+
+Los conjuntos de datos publicados en https://fpaldia.es/datos/ se dedican
+al dominio público bajo CC0 1.0: puedes copiarlos, modificarlos,
+distribuirlos y usarlos, incluso con fines comerciales, sin pedir permiso.
+
+Texto legal completo: https://creativecommons.org/publicdomain/zero/1.0/legalcode.es
+Resumen: https://creativecommons.org/publicdomain/zero/1.0/deed.es
+
+La dedicación cubre los datos y su documentación. No cubre el resto del
+sitio fpaldia.es, que se publica con derechos reservados (ver /NOTICE).
